@@ -1,0 +1,24 @@
+[0.079s] Invoking command in '/home/farhan/MECANUM_DRIVE/ros2_ws/build/gz_ros2_bridge_plugin': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/farhan/MECANUM_DRIVE/ros2_ws/build/gz_ros2_bridge_plugin -- -j4 -l4
+[0.733s] [100%] Built target gz_ros2_bridge_plugin
+[0.860s] Invoked command in '/home/farhan/MECANUM_DRIVE/ros2_ws/build/gz_ros2_bridge_plugin' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/farhan/MECANUM_DRIVE/ros2_ws/build/gz_ros2_bridge_plugin -- -j4 -l4
+[1.032s] Invoking command in '/home/farhan/MECANUM_DRIVE/ros2_ws/build/gz_ros2_bridge_plugin': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/farhan/MECANUM_DRIVE/ros2_ws/build/gz_ros2_bridge_plugin
+[1.098s] -- Install configuration: ""
+[1.109s] -- Up-to-date: /home/farhan/MECANUM_DRIVE/ros2_ws/install/gz_ros2_bridge_plugin/lib/libgz_ros2_bridge_plugin.so
+[1.110s] -- Up-to-date: /home/farhan/MECANUM_DRIVE/ros2_ws/install/gz_ros2_bridge_plugin/share/gz_ros2_bridge_plugin/worlds
+[1.110s] -- Installing: /home/farhan/MECANUM_DRIVE/ros2_ws/install/gz_ros2_bridge_plugin/share/gz_ros2_bridge_plugin/worlds/mecanum_drive_with_ros2_bridge.sdf
+[1.116s] -- Up-to-date: /home/farhan/MECANUM_DRIVE/ros2_ws/install/gz_ros2_bridge_plugin/share/ament_index/resource_index/package_run_dependencies/gz_ros2_bridge_plugin
+[1.116s] -- Up-to-date: /home/farhan/MECANUM_DRIVE/ros2_ws/install/gz_ros2_bridge_plugin/share/ament_index/resource_index/parent_prefix_path/gz_ros2_bridge_plugin
+[1.116s] -- Up-to-date: /home/farhan/MECANUM_DRIVE/ros2_ws/install/gz_ros2_bridge_plugin/share/gz_ros2_bridge_plugin/environment/ament_prefix_path.sh
+[1.117s] -- Up-to-date: /home/farhan/MECANUM_DRIVE/ros2_ws/install/gz_ros2_bridge_plugin/share/gz_ros2_bridge_plugin/environment/ament_prefix_path.dsv
+[1.117s] -- Up-to-date: /home/farhan/MECANUM_DRIVE/ros2_ws/install/gz_ros2_bridge_plugin/share/gz_ros2_bridge_plugin/environment/path.sh
+[1.117s] -- Up-to-date: /home/farhan/MECANUM_DRIVE/ros2_ws/install/gz_ros2_bridge_plugin/share/gz_ros2_bridge_plugin/environment/path.dsv
+[1.119s] -- Up-to-date: /home/farhan/MECANUM_DRIVE/ros2_ws/install/gz_ros2_bridge_plugin/share/gz_ros2_bridge_plugin/local_setup.bash
+[1.121s] -- Up-to-date: /home/farhan/MECANUM_DRIVE/ros2_ws/install/gz_ros2_bridge_plugin/share/gz_ros2_bridge_plugin/local_setup.sh
+[1.121s] -- Up-to-date: /home/farhan/MECANUM_DRIVE/ros2_ws/install/gz_ros2_bridge_plugin/share/gz_ros2_bridge_plugin/local_setup.zsh
+[1.121s] -- Up-to-date: /home/farhan/MECANUM_DRIVE/ros2_ws/install/gz_ros2_bridge_plugin/share/gz_ros2_bridge_plugin/local_setup.dsv
+[1.124s] -- Installing: /home/farhan/MECANUM_DRIVE/ros2_ws/install/gz_ros2_bridge_plugin/share/gz_ros2_bridge_plugin/package.dsv
+[1.124s] -- Up-to-date: /home/farhan/MECANUM_DRIVE/ros2_ws/install/gz_ros2_bridge_plugin/share/ament_index/resource_index/packages/gz_ros2_bridge_plugin
+[1.124s] -- Up-to-date: /home/farhan/MECANUM_DRIVE/ros2_ws/install/gz_ros2_bridge_plugin/share/gz_ros2_bridge_plugin/cmake/gz_ros2_bridge_pluginConfig.cmake
+[1.125s] -- Up-to-date: /home/farhan/MECANUM_DRIVE/ros2_ws/install/gz_ros2_bridge_plugin/share/gz_ros2_bridge_plugin/cmake/gz_ros2_bridge_pluginConfig-version.cmake
+[1.125s] -- Up-to-date: /home/farhan/MECANUM_DRIVE/ros2_ws/install/gz_ros2_bridge_plugin/share/gz_ros2_bridge_plugin/package.xml
+[1.137s] Invoked command in '/home/farhan/MECANUM_DRIVE/ros2_ws/build/gz_ros2_bridge_plugin' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/farhan/MECANUM_DRIVE/ros2_ws/build/gz_ros2_bridge_plugin

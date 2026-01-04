@@ -1,0 +1,10 @@
+/home/farhan/MECANUM_DRIVE/ros2_ws/build/gz_ros2_bridge_plugin/CMakeFiles/uninstall.dir
+/home/farhan/MECANUM_DRIVE/ros2_ws/build/gz_ros2_bridge_plugin/CMakeFiles/gz_ros2_bridge_plugin_uninstall.dir
+/home/farhan/MECANUM_DRIVE/ros2_ws/build/gz_ros2_bridge_plugin/CMakeFiles/gz_ros2_bridge_plugin.dir
+/home/farhan/MECANUM_DRIVE/ros2_ws/build/gz_ros2_bridge_plugin/CMakeFiles/test.dir
+/home/farhan/MECANUM_DRIVE/ros2_ws/build/gz_ros2_bridge_plugin/CMakeFiles/edit_cache.dir
+/home/farhan/MECANUM_DRIVE/ros2_ws/build/gz_ros2_bridge_plugin/CMakeFiles/rebuild_cache.dir
+/home/farhan/MECANUM_DRIVE/ros2_ws/build/gz_ros2_bridge_plugin/CMakeFiles/list_install_components.dir
+/home/farhan/MECANUM_DRIVE/ros2_ws/build/gz_ros2_bridge_plugin/CMakeFiles/install.dir
+/home/farhan/MECANUM_DRIVE/ros2_ws/build/gz_ros2_bridge_plugin/CMakeFiles/install/local.dir
+/home/farhan/MECANUM_DRIVE/ros2_ws/build/gz_ros2_bridge_plugin/CMakeFiles/install/strip.dir

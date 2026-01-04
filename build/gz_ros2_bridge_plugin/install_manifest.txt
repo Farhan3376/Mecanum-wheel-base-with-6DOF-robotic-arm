@@ -1,0 +1,17 @@
+/home/farhan/MECANUM_DRIVE/ros2_ws/install/gz_ros2_bridge_plugin/lib/libgz_ros2_bridge_plugin.so
+/home/farhan/MECANUM_DRIVE/ros2_ws/install/gz_ros2_bridge_plugin/share/gz_ros2_bridge_plugin/worlds/mecanum_drive_with_ros2_bridge.sdf
+/home/farhan/MECANUM_DRIVE/ros2_ws/install/gz_ros2_bridge_plugin/share/ament_index/resource_index/package_run_dependencies/gz_ros2_bridge_plugin
+/home/farhan/MECANUM_DRIVE/ros2_ws/install/gz_ros2_bridge_plugin/share/ament_index/resource_index/parent_prefix_path/gz_ros2_bridge_plugin
+/home/farhan/MECANUM_DRIVE/ros2_ws/install/gz_ros2_bridge_plugin/share/gz_ros2_bridge_plugin/environment/ament_prefix_path.sh
+/home/farhan/MECANUM_DRIVE/ros2_ws/install/gz_ros2_bridge_plugin/share/gz_ros2_bridge_plugin/environment/ament_prefix_path.dsv
+/home/farhan/MECANUM_DRIVE/ros2_ws/install/gz_ros2_bridge_plugin/share/gz_ros2_bridge_plugin/environment/path.sh
+/home/farhan/MECANUM_DRIVE/ros2_ws/install/gz_ros2_bridge_plugin/share/gz_ros2_bridge_plugin/environment/path.dsv
+/home/farhan/MECANUM_DRIVE/ros2_ws/install/gz_ros2_bridge_plugin/share/gz_ros2_bridge_plugin/local_setup.bash
+/home/farhan/MECANUM_DRIVE/ros2_ws/install/gz_ros2_bridge_plugin/share/gz_ros2_bridge_plugin/local_setup.sh
+/home/farhan/MECANUM_DRIVE/ros2_ws/install/gz_ros2_bridge_plugin/share/gz_ros2_bridge_plugin/local_setup.zsh
+/home/farhan/MECANUM_DRIVE/ros2_ws/install/gz_ros2_bridge_plugin/share/gz_ros2_bridge_plugin/local_setup.dsv
+/home/farhan/MECANUM_DRIVE/ros2_ws/install/gz_ros2_bridge_plugin/share/gz_ros2_bridge_plugin/package.dsv
+/home/farhan/MECANUM_DRIVE/ros2_ws/install/gz_ros2_bridge_plugin/share/ament_index/resource_index/packages/gz_ros2_bridge_plugin
+/home/farhan/MECANUM_DRIVE/ros2_ws/install/gz_ros2_bridge_plugin/share/gz_ros2_bridge_plugin/cmake/gz_ros2_bridge_pluginConfig.cmake
+/home/farhan/MECANUM_DRIVE/ros2_ws/install/gz_ros2_bridge_plugin/share/gz_ros2_bridge_plugin/cmake/gz_ros2_bridge_pluginConfig-version.cmake
+/home/farhan/MECANUM_DRIVE/ros2_ws/install/gz_ros2_bridge_plugin/share/gz_ros2_bridge_plugin/package.xml

@@ -1,0 +1,55 @@
+[0.059s] Invoking command in '/home/farhan/MECANUM_DRIVE/ros2_ws/build/gz_ros2_bridge_plugin': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/farhan/MECANUM_DRIVE/ros2_ws/gz_ros2_bridge_plugin -DCMAKE_INSTALL_PREFIX=/home/farhan/MECANUM_DRIVE/ros2_ws/install/gz_ros2_bridge_plugin
+[0.588s] -- The C compiler identification is GNU 11.4.0
+[1.084s] -- The CXX compiler identification is GNU 11.4.0
+[1.146s] -- Detecting C compiler ABI info
+[1.672s] -- Detecting C compiler ABI info - done
+[1.747s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.748s] -- Detecting C compile features
+[1.755s] -- Detecting C compile features - done
+[1.778s] -- Detecting CXX compiler ABI info
+[2.177s] -- Detecting CXX compiler ABI info - done
+[2.211s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[2.214s] -- Detecting CXX compile features
+[2.219s] -- Detecting CXX compile features - done
+[2.287s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[3.103s] -- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter 
+[3.698s] -- Found rclcpp: 16.0.14 (/opt/ros/humble/share/rclcpp/cmake)
+[4.037s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[4.071s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[4.130s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[4.237s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[4.357s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[4.701s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[4.726s] -- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)
+[5.271s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  
+[5.428s] -- Found FastRTPS: /opt/ros/humble/include  
+[5.629s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[5.710s] -- Looking for pthread.h
+[6.144s] -- Looking for pthread.h - found
+[6.145s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[6.529s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[6.532s] -- Found Threads: TRUE  
+[6.939s] -- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)
+[7.052s] -- Found nav_msgs: 4.9.0 (/opt/ros/humble/share/nav_msgs/cmake)
+[7.188s] -- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[7.313s] -- Found tf2_ros: 0.25.16 (/opt/ros/humble/share/tf2_ros/cmake)
+[8.107s] [31mCMake Error at CMakeLists.txt:15 (find_package):
+[8.107s]   By not providing "Findgz-cmake3.cmake" in CMAKE_MODULE_PATH this project
+[8.111s]   has asked CMake to find a package configuration file provided by
+[8.112s]   "gz-cmake3", but CMake did not find one.
+[8.113s] 
+[8.117s]   Could not find a package configuration file provided by "gz-cmake3" with
+[8.117s]   any of the following names:
+[8.117s] 
+[8.118s]     gz-cmake3Config.cmake
+[8.118s]     gz-cmake3-config.cmake
+[8.118s] 
+[8.118s]   Add the installation prefix of "gz-cmake3" to CMAKE_PREFIX_PATH or set
+[8.118s]   "gz-cmake3_DIR" to a directory containing one of the above files.  If
+[8.118s]   "gz-cmake3" provides a separate development package or SDK, be sure it has
+[8.119s]   been installed.
+[8.119s] 
+[8.119s] [0m
+[8.119s] -- Configuring incomplete, errors occurred!
+[8.119s] See also "/home/farhan/MECANUM_DRIVE/ros2_ws/build/gz_ros2_bridge_plugin/CMakeFiles/CMakeOutput.log".
+[8.166s] Invoked command in '/home/farhan/MECANUM_DRIVE/ros2_ws/build/gz_ros2_bridge_plugin' returned '1': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/farhan/MECANUM_DRIVE/ros2_ws/gz_ros2_bridge_plugin -DCMAKE_INSTALL_PREFIX=/home/farhan/MECANUM_DRIVE/ros2_ws/install/gz_ros2_bridge_plugin

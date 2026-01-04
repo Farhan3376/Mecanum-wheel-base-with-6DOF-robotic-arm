@@ -1,0 +1,1042 @@
+[0.000000] (-) TimerEvent: {}
+[0.000914] (gz_ros2_bridge_plugin) JobQueued: {'identifier': 'gz_ros2_bridge_plugin', 'dependencies': OrderedDict()}
+[0.002063] (gz_ros2_bridge_plugin) JobStarted: {'identifier': 'gz_ros2_bridge_plugin'}
+[0.030602] (gz_ros2_bridge_plugin) JobProgress: {'identifier': 'gz_ros2_bridge_plugin', 'progress': 'cmake'}
+[0.030779] (gz_ros2_bridge_plugin) Command: {'cmd': ['/usr/bin/cmake', '/home/farhan/MECANUM_DRIVE/ros2_ws/gz_ros2_bridge_plugin', '-DCMAKE_INSTALL_PREFIX=/home/farhan/MECANUM_DRIVE/ros2_ws/install/gz_ros2_bridge_plugin'], 'cwd': '/home/farhan/MECANUM_DRIVE/ros2_ws/build/gz_ros2_bridge_plugin', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'farhan'), ('LC_TIME', 'ur_PK'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/antigravity/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins::/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('ANTIGRAVITY_CLI_ALIAS', 'agy'), ('HOME', '/home/farhan'), ('CHROME_DESKTOP', 'antigravity.desktop'), ('OLDPWD', '/home/farhan/MECANUM_DRIVE'), ('TERM_PROGRAM_VERSION', '1.104.0'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/antigravity.desktop'), ('GAZEBO_MASTER_URI', 'http://localhost:11345'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('PAGER', 'cat'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/antigravity/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'ur_PK'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/antigravity/antigravity'), ('MANAGERPID', '907'), ('SYSTEMD_EXEC_PID', '1065'), ('IM_CONFIG_CHECK_ENV', '1'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('ANTIGRAVITY_AGENT', '1'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '3301'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/farhan/turtlebot3_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'farhan'), ('JOURNAL_STREAM', '8:10481'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'farhan'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo-11/models:/usr/share/gazebo-11/models:'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('PATH', '/home/farhan/.local/bin:/opt/ros/humble/bin:/home/farhan/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/farhan-HP-EliteBook-840-G3:@/tmp/.ICE-unix/1014,unix/farhan-HP-EliteBook-840-G3:/tmp/.ICE-unix/1014'), ('INVOCATION_ID', 'acf3554fa6874bd6b9365fc0d115bbc1'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'ur_PK'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('LC_TELEPHONE', 'ur_PK'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.MO0SI3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-ee0bf26ec7.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '30'), ('AMENT_PREFIX_PATH', '/home/farhan/turtlebot3_ws/install/turtlebot3_simulations:/home/farhan/turtlebot3_ws/install/turtlebot3_manipulation_gazebo:/home/farhan/turtlebot3_ws/install/turtlebot3_gazebo:/home/farhan/turtlebot3_ws/install/turtlebot3_fake_node:/opt/ros/humble'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('LC_NAME', 'ur_PK'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'ur_PK'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo-11:/usr/share/gazebo-11:'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'ur_PK'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/farhan/MECANUM_DRIVE/ros2_ws/build/gz_ros2_bridge_plugin'), ('TURTLEBOT3_MODEL', 'waffle_pi'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('GAZEBO_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'ur_PK'), ('LC_PAPER', 'ur_PK'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/farhan/turtlebot3_ws/install/turtlebot3_simulations:/home/farhan/turtlebot3_ws/install/turtlebot3_manipulation_gazebo:/home/farhan/turtlebot3_ws/install/turtlebot3_gazebo:/home/farhan/turtlebot3_ws/install/turtlebot3_fake_node:/opt/ros/humble')]), 'shell': False}
+[0.078369] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[0.100020] (-) TimerEvent: {}
+[0.200732] (-) TimerEvent: {}
+[0.302610] (-) TimerEvent: {}
+[0.403219] (-) TimerEvent: {}
+[0.483915] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Found rclcpp: 16.0.14 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[0.504107] (-) TimerEvent: {}
+[0.599222] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[0.604337] (-) TimerEvent: {}
+[0.607624] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[0.627748] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[0.656344] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[0.704658] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[0.705035] (-) TimerEvent: {}
+[0.806374] (-) TimerEvent: {}
+[0.809942] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[0.815352] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[0.909771] (-) TimerEvent: {}
+[1.010726] (-) TimerEvent: {}
+[1.105469] (gz_ros2_bridge_plugin) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[1.111572] (-) TimerEvent: {}
+[1.214154] (-) TimerEvent: {}
+[1.316665] (-) TimerEvent: {}
+[1.322202] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)\n'}
+[1.417397] (-) TimerEvent: {}
+[1.418935] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Found nav_msgs: 4.9.0 (/opt/ros/humble/share/nav_msgs/cmake)\n'}
+[1.500459] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[1.519222] (-) TimerEvent: {}
+[1.580221] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Found tf2_ros: 0.25.16 (/opt/ros/humble/share/tf2_ros/cmake)\n'}
+[1.619283] (-) TimerEvent: {}
+[1.720617] (-) TimerEvent: {}
+[1.821030] (-) TimerEvent: {}
+[1.826365] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-plugin2 -- found version 2.0.4\n'}
+[1.827712] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for dependencies of gz-plugin2\n'}
+[1.834433] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-utils2 -- found version 2.2.1\n'}
+[1.835865] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for dependencies of gz-utils2\n'}
+[1.837198] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for <gz-utils2> component [cli]\n'}
+[1.843494] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-utils2-cli -- found version 2.2.1\n'}
+[1.845063] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for dependencies of gz-utils2-cli\n'}
+[1.846322] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for <gz-plugin2> component [register]\n'}
+[1.853465] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-plugin2-register -- found version 2.0.4\n'}
+[1.854882] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for dependencies of gz-plugin2-register\n'}
+[1.863499] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-sim7 -- found version 7.9.0\n'}
+[1.866488] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for dependencies of gz-sim7\n'}
+[1.873993] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for sdformat13 -- found version 13.9.0\n'}
+[1.875108] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for dependencies of sdformat13\n'}
+[1.888356] (gz_ros2_bridge_plugin) StdoutLine: {'line': b"-- Checking for module 'tinyxml2'\n"}
+[1.918746] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'--   Found tinyxml2, version 9.0.0\n'}
+[1.921150] (-) TimerEvent: {}
+[2.011188] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-math7 -- found version 7.5.1\n'}
+[2.013840] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for dependencies of gz-math7\n'}
+[2.015226] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-utils2 -- found version 2.2.1\n'}
+[2.017469] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-utils2 -- found version 2.2.1\n'}
+[2.020216] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-plugin2 -- found version 2.0.4\n'}
+[2.021251] (-) TimerEvent: {}
+[2.021660] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for dependencies of gz-plugin2\n'}
+[2.023195] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-utils2 -- found version 2.2.1\n'}
+[2.023534] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for <gz-plugin2> component [loader]\n'}
+[2.030237] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-plugin2-loader -- found version 2.0.4\n'}
+[2.031860] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for dependencies of gz-plugin2-loader\n'}
+[2.033411] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for <gz-plugin2> component [register]\n'}
+[2.046257] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-transport12 -- found version 12.2.2\n'}
+[2.047598] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for dependencies of gz-transport12\n'}
+[2.121920] (-) TimerEvent: {}
+[2.147226] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Found Protobuf: /usr/lib/x86_64-linux-gnu/libprotobuf.so (found version "3.12.4") \n'}
+[2.181695] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Config-file not installed for ZeroMQ -- checking for pkg-config\n'}
+[2.195326] (gz_ros2_bridge_plugin) StdoutLine: {'line': b"-- Checking for module 'libzmq >= 4'\n"}
+[2.222052] (-) TimerEvent: {}
+[2.226132] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'--   Found libzmq , version 4.3.4\n'}
+[2.308124] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Found ZeroMQ: TRUE (Required is at least version "4") \n'}
+[2.322149] (-) TimerEvent: {}
+[2.324181] (gz_ros2_bridge_plugin) StdoutLine: {'line': b"-- Checking for module 'uuid'\n"}
+[2.360395] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'--   Found uuid, version 2.37.2\n'}
+[2.422273] (-) TimerEvent: {}
+[2.448434] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Found UUID: TRUE  \n'}
+[2.449547] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-utils2 -- found version 2.2.1\n'}
+[2.458126] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-msgs9 -- found version 9.5.1\n'}
+[2.459557] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for dependencies of gz-msgs9\n'}
+[2.512581] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-math7 -- found version 7.5.1\n'}
+[2.522360] (-) TimerEvent: {}
+[2.526650] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for <gz-transport12> component [log]\n'}
+[2.533552] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-transport12-log -- found version 12.2.2\n'}
+[2.534730] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for dependencies of gz-transport12-log\n'}
+[2.535917] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for <gz-transport12> component [parameters]\n'}
+[2.541443] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-transport12-parameters -- found version 12.2.2\n'}
+[2.542602] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for dependencies of gz-transport12-parameters\n'}
+[2.544408] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-msgs9 -- found version 9.5.1\n'}
+[2.550336] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-common5 -- found version 5.7.1\n'}
+[2.551531] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for dependencies of gz-common5\n'}
+[2.552076] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-utils2 -- found version 2.2.1\n'}
+[2.552930] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for dlfcn.h - found\n'}
+[2.554903] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for libdl - found\n'}
+[2.557458] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Found DL: TRUE  \n'}
+[2.569245] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for <gz-common5> component [profiler]\n'}
+[2.574801] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-common5-profiler -- found version 5.7.1\n'}
+[2.575967] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for dependencies of gz-common5-profiler\n'}
+[2.577034] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for <gz-common5> component [events]\n'}
+[2.582555] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-common5-events -- found version 5.7.1\n'}
+[2.584161] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for dependencies of gz-common5-events\n'}
+[2.585971] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-math7 -- found version 7.5.1\n'}
+[2.589018] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for <gz-common5> component [av]\n'}
+[2.597087] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-common5-av -- found version 5.7.1\n'}
+[2.598468] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for dependencies of gz-common5-av\n'}
+[2.610587] (gz_ros2_bridge_plugin) StdoutLine: {'line': b"-- Checking for module 'libswscale'\n"}
+[2.622517] (-) TimerEvent: {}
+[2.647718] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'--   Found libswscale, version 5.9.100\n'}
+[2.722713] (-) TimerEvent: {}
+[2.739536] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Found SWSCALE: TRUE  \n'}
+[2.752410] (gz_ros2_bridge_plugin) StdoutLine: {'line': b"-- Checking for module 'libavdevice >= 56.4.100'\n"}
+[2.789596] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'--   Found libavdevice , version 58.13.100\n'}
+[2.822925] (-) TimerEvent: {}
+[2.878555] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Found AVDEVICE: TRUE (Required is at least version "56.4.100") \n'}
+[2.899497] (gz_ros2_bridge_plugin) StdoutLine: {'line': b"-- Checking for module 'libavformat'\n"}
+[2.923672] (-) TimerEvent: {}
+[2.943109] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'--   Found libavformat, version 58.76.100\n'}
+[3.023775] (-) TimerEvent: {}
+[3.039908] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Found AVFORMAT: TRUE  \n'}
+[3.053210] (gz_ros2_bridge_plugin) StdoutLine: {'line': b"-- Checking for module 'libavcodec'\n"}
+[3.088291] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'--   Found libavcodec, version 58.134.100\n'}
+[3.126554] (-) TimerEvent: {}
+[3.160719] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Found AVCODEC: TRUE  \n'}
+[3.170428] (gz_ros2_bridge_plugin) StdoutLine: {'line': b"-- Checking for module 'libavutil'\n"}
+[3.199565] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'--   Found libavutil, version 56.70.100\n'}
+[3.226695] (-) TimerEvent: {}
+[3.301072] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Found AVUTIL: TRUE  \n'}
+[3.302550] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for <gz-common5> component [io]\n'}
+[3.307813] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-common5-io -- found version 5.7.1\n'}
+[3.308856] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for dependencies of gz-common5-io\n'}
+[3.315147] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-fuel_tools8 -- found version 8.2.0\n'}
+[3.316025] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for dependencies of gz-fuel_tools8\n'}
+[3.328551] (-) TimerEvent: {}
+[3.428935] (-) TimerEvent: {}
+[3.529397] (-) TimerEvent: {}
+[3.572207] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Found CURL: /usr/lib/x86_64-linux-gnu/libcurl.so (found version "7.81.0")  \n'}
+[3.625248] (gz_ros2_bridge_plugin) StdoutLine: {'line': b"-- Checking for module 'jsoncpp'\n"}
+[3.629511] (-) TimerEvent: {}
+[3.723511] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'--   Found jsoncpp, version 1.9.5\n'}
+[3.729746] (-) TimerEvent: {}
+[3.822173] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Found JSONCPP: TRUE  \n'}
+[3.829860] (-) TimerEvent: {}
+[3.838549] (gz_ros2_bridge_plugin) StdoutLine: {'line': b"-- Checking for module 'libzip'\n"}
+[3.884666] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'--   Found libzip, version 1.7.3\n'}
+[3.930127] (-) TimerEvent: {}
+[4.013373] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Found ZIP: TRUE  \n'}
+[4.016150] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-utils2 -- found version 2.2.1\n'}
+[4.018825] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-common5 -- found version 5.7.1\n'}
+[4.019995] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for dependencies of gz-common5\n'}
+[4.021520] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-utils2 -- found version 2.2.1\n'}
+[4.021926] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for dlfcn.h - found\n'}
+[4.022143] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for libdl - found\n'}
+[4.030280] (-) TimerEvent: {}
+[4.048428] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for <gz-common5> component [testing]\n'}
+[4.057237] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-common5-testing -- found version 5.7.1\n'}
+[4.058543] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for dependencies of gz-common5-testing\n'}
+[4.061460] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-math7 -- found version 7.5.1\n'}
+[4.063358] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-msgs9 -- found version 9.5.1\n'}
+[4.072813] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-gui7 -- found version 7.2.2\n'}
+[4.073957] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for dependencies of gz-gui7\n'}
+[4.130469] (-) TimerEvent: {}
+[4.165196] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-utils2 -- found version 2.2.1\n'}
+[4.166686] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-math7 -- found version 7.5.1\n'}
+[4.167778] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-common5 -- found version 5.7.1\n'}
+[4.168983] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-plugin2 -- found version 2.0.4\n'}
+[4.170153] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-transport12 -- found version 12.2.2\n'}
+[4.178746] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-rendering7 -- found version 7.5.0\n'}
+[4.180083] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for dependencies of gz-rendering7\n'}
+[4.181084] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-math7 -- found version 7.5.1\n'}
+[4.182617] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for dependencies of gz-math7\n'}
+[4.184017] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-utils2 -- found version 2.2.1\n'}
+[4.184304] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for <gz-math7> component [eigen3]\n'}
+[4.193335] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-math7-eigen3 -- found version 7.5.1\n'}
+[4.195584] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for dependencies of gz-math7-eigen3\n'}
+[4.230609] (-) TimerEvent: {}
+[4.233798] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-common5 -- found version 5.7.1\n'}
+[4.235049] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for dependencies of gz-common5\n'}
+[4.236118] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-utils2 -- found version 2.2.1\n'}
+[4.236609] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for dlfcn.h - found\n'}
+[4.236826] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for libdl - found\n'}
+[4.251175] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for <gz-common5> component [graphics]\n'}
+[4.256982] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-common5-graphics -- found version 5.7.1\n'}
+[4.258164] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for dependencies of gz-common5-graphics\n'}
+[4.259078] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-math7 -- found version 7.5.1\n'}
+[4.278277] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Found GzAssimp: TRUE (found version "5.2.0") \n'}
+[4.279486] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for <gz-common5> component [events]\n'}
+[4.280817] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for <gz-common5> component [geospatial]\n'}
+[4.296259] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-common5-geospatial -- found version 5.7.1\n'}
+[4.297413] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for dependencies of gz-common5-geospatial\n'}
+[4.298078] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-math7 -- found version 7.5.1\n'}
+[4.299572] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-common5 -- found version 5.7.1\n'}
+[4.302397] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-plugin2 -- found version 2.0.4\n'}
+[4.303516] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for dependencies of gz-plugin2\n'}
+[4.304397] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-utils2 -- found version 2.2.1\n'}
+[4.305453] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for <gz-plugin2> component [all]\n'}
+[4.312290] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for all libraries of gz-plugin2 -- found version 2.0.4\n'}
+[4.316138] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-plugin2 -- found version 2.0.4\n'}
+[4.321659] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-utils2 -- found version 2.2.1\n'}
+[4.330743] (-) TimerEvent: {}
+[4.338343] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Found OpenGL: /usr/lib/x86_64-linux-gnu/libOpenGL.so  found components: OpenGL \n'}
+[4.341341] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-msgs9 -- found version 9.5.1\n'}
+[4.430840] (-) TimerEvent: {}
+[4.441706] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-physics6 -- found version 6.7.0\n'}
+[4.442895] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for dependencies of gz-physics6\n'}
+[4.443836] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-common5 -- found version 5.7.1\n'}
+[4.444892] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-math7 -- found version 7.5.1\n'}
+[4.446861] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-plugin2 -- found version 2.0.4\n'}
+[4.450592] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-utils2 -- found version 2.2.1\n'}
+[4.453563] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for <gz-physics6> component [heightmap]\n'}
+[4.460435] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-physics6-heightmap -- found version 6.7.0\n'}
+[4.462855] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for dependencies of gz-physics6-heightmap\n'}
+[4.463186] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-common5 -- found version 5.7.1\n'}
+[4.466631] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for <gz-physics6> component [mesh]\n'}
+[4.474844] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-physics6-mesh -- found version 6.7.0\n'}
+[4.479583] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for dependencies of gz-physics6-mesh\n'}
+[4.479936] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-common5 -- found version 5.7.1\n'}
+[4.480155] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for <gz-physics6> component [sdf]\n'}
+[4.486846] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-physics6-sdf -- found version 6.7.0\n'}
+[4.487130] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for dependencies of gz-physics6-sdf\n'}
+[4.487303] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for sdformat13 -- found version 13.9.0\n'}
+[4.499642] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-sensors7 -- found version 7.3.1\n'}
+[4.499997] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for dependencies of gz-sensors7\n'}
+[4.530955] (-) TimerEvent: {}
+[4.548377] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-math7 -- found version 7.5.1\n'}
+[4.549934] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-common5 -- found version 5.7.1\n'}
+[4.550345] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-transport12 -- found version 12.2.2\n'}
+[4.551258] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-rendering7 -- found version 7.5.0\n'}
+[4.552235] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-msgs9 -- found version 9.5.1\n'}
+[4.553167] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for sdformat13 -- found version 13.9.0\n'}
+[4.554443] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for <gz-sensors7> component [air_pressure]\n'}
+[4.561715] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-sensors7-air_pressure -- found version 7.3.1\n'}
+[4.563086] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for dependencies of gz-sensors7-air_pressure\n'}
+[4.564310] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for <gz-sensors7> component [air_speed]\n'}
+[4.574937] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-sensors7-air_speed -- found version 7.3.1\n'}
+[4.577910] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for dependencies of gz-sensors7-air_speed\n'}
+[4.578620] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for <gz-sensors7> component [altimeter]\n'}
+[4.588893] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-sensors7-altimeter -- found version 7.3.1\n'}
+[4.593202] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for dependencies of gz-sensors7-altimeter\n'}
+[4.594357] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for <gz-sensors7> component [imu]\n'}
+[4.601623] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-sensors7-imu -- found version 7.3.1\n'}
+[4.602992] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for dependencies of gz-sensors7-imu\n'}
+[4.603697] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for <gz-sensors7> component [force_torque]\n'}
+[4.610576] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-sensors7-force_torque -- found version 7.3.1\n'}
+[4.612090] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for dependencies of gz-sensors7-force_torque\n'}
+[4.613083] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for <gz-sensors7> component [logical_camera]\n'}
+[4.619346] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-sensors7-logical_camera -- found version 7.3.1\n'}
+[4.621459] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for dependencies of gz-sensors7-logical_camera\n'}
+[4.622314] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for <gz-sensors7> component [magnetometer]\n'}
+[4.628134] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-sensors7-magnetometer -- found version 7.3.1\n'}
+[4.630019] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for dependencies of gz-sensors7-magnetometer\n'}
+[4.631872] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for <gz-sensors7> component [navsat]\n'}
+[4.632320] (-) TimerEvent: {}
+[4.640581] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-sensors7-navsat -- found version 7.3.1\n'}
+[4.642330] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for dependencies of gz-sensors7-navsat\n'}
+[4.643217] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for <gz-sensors7> component [rendering]\n'}
+[4.649796] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-sensors7-rendering -- found version 7.3.1\n'}
+[4.651208] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for dependencies of gz-sensors7-rendering\n'}
+[4.651977] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for <gz-sensors7> component [lidar]\n'}
+[4.658715] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-sensors7-lidar -- found version 7.3.1\n'}
+[4.660313] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for dependencies of gz-sensors7-lidar\n'}
+[4.662880] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-sensors7 -- found version 7.3.1\n'}
+[4.663164] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for <gz-sensors7> component [gpu_lidar]\n'}
+[4.669245] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-sensors7-gpu_lidar -- found version 7.3.1\n'}
+[4.670441] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for dependencies of gz-sensors7-gpu_lidar\n'}
+[4.671131] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-sensors7 -- found version 7.3.1\n'}
+[4.675640] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for <gz-sensors7> component [camera]\n'}
+[4.684331] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-sensors7-camera -- found version 7.3.1\n'}
+[4.685281] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for dependencies of gz-sensors7-camera\n'}
+[4.687710] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-sensors7 -- found version 7.3.1\n'}
+[4.688463] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for <gz-sensors7> component [boundingbox_camera]\n'}
+[4.695300] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-sensors7-boundingbox_camera -- found version 7.3.1\n'}
+[4.697672] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for dependencies of gz-sensors7-boundingbox_camera\n'}
+[4.701432] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for <gz-sensors7> component [segmentation_camera]\n'}
+[4.711112] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-sensors7-segmentation_camera -- found version 7.3.1\n'}
+[4.712677] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for dependencies of gz-sensors7-segmentation_camera\n'}
+[4.714284] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for <gz-sensors7> component [depth_camera]\n'}
+[4.722022] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-sensors7-depth_camera -- found version 7.3.1\n'}
+[4.723424] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for dependencies of gz-sensors7-depth_camera\n'}
+[4.724619] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-sensors7 -- found version 7.3.1\n'}
+[4.726019] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for <gz-sensors7> component [rgbd_camera]\n'}
+[4.733665] (-) TimerEvent: {}
+[4.734028] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-sensors7-rgbd_camera -- found version 7.3.1\n'}
+[4.735308] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for dependencies of gz-sensors7-rgbd_camera\n'}
+[4.736304] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-sensors7 -- found version 7.3.1\n'}
+[4.737793] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for <gz-sensors7> component [thermal_camera]\n'}
+[4.747633] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-sensors7-thermal_camera -- found version 7.3.1\n'}
+[4.747900] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for dependencies of gz-sensors7-thermal_camera\n'}
+[4.748050] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-sensors7 -- found version 7.3.1\n'}
+[4.750457] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for <gz-sensors7> component [wide_angle_camera]\n'}
+[4.756371] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-sensors7-wide_angle_camera -- found version 7.3.1\n'}
+[4.757649] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Searching for dependencies of gz-sensors7-wide_angle_camera\n'}
+[4.760218] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-rendering7 -- found version 7.5.0\n'}
+[4.761278] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-math7 -- found version 7.5.1\n'}
+[4.762326] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-utils2 -- found version 2.2.1\n'}
+[4.820603] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-transport12 -- found version 12.2.2\n'}
+[4.823723] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for gz-msgs9 -- found version 9.5.1\n'}
+[4.833788] (-) TimerEvent: {}
+[4.934200] (-) TimerEvent: {}
+[5.031037] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Configuring done\n'}
+[5.034676] (-) TimerEvent: {}
+[5.117715] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Generating done\n'}
+[5.133733] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Build files have been written to: /home/farhan/MECANUM_DRIVE/ros2_ws/build/gz_ros2_bridge_plugin\n'}
+[5.136430] (-) TimerEvent: {}
+[5.179054] (gz_ros2_bridge_plugin) CommandEnded: {'returncode': 0}
+[5.194093] (gz_ros2_bridge_plugin) JobProgress: {'identifier': 'gz_ros2_bridge_plugin', 'progress': 'build'}
+[5.194260] (gz_ros2_bridge_plugin) Command: {'cmd': ['/usr/bin/cmake', '--build', '/home/farhan/MECANUM_DRIVE/ros2_ws/build/gz_ros2_bridge_plugin', '--', '-j4', '-l4'], 'cwd': '/home/farhan/MECANUM_DRIVE/ros2_ws/build/gz_ros2_bridge_plugin', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'farhan'), ('LC_TIME', 'ur_PK'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/antigravity/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins::/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('ANTIGRAVITY_CLI_ALIAS', 'agy'), ('HOME', '/home/farhan'), ('CHROME_DESKTOP', 'antigravity.desktop'), ('OLDPWD', '/home/farhan/MECANUM_DRIVE'), ('TERM_PROGRAM_VERSION', '1.104.0'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/antigravity.desktop'), ('GAZEBO_MASTER_URI', 'http://localhost:11345'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('PAGER', 'cat'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/antigravity/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'ur_PK'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/antigravity/antigravity'), ('MANAGERPID', '907'), ('SYSTEMD_EXEC_PID', '1065'), ('IM_CONFIG_CHECK_ENV', '1'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('ANTIGRAVITY_AGENT', '1'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '3301'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/farhan/turtlebot3_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'farhan'), ('JOURNAL_STREAM', '8:10481'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'farhan'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo-11/models:/usr/share/gazebo-11/models:'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('PATH', '/home/farhan/.local/bin:/opt/ros/humble/bin:/home/farhan/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/farhan-HP-EliteBook-840-G3:@/tmp/.ICE-unix/1014,unix/farhan-HP-EliteBook-840-G3:/tmp/.ICE-unix/1014'), ('INVOCATION_ID', 'acf3554fa6874bd6b9365fc0d115bbc1'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'ur_PK'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('LC_TELEPHONE', 'ur_PK'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.MO0SI3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-ee0bf26ec7.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '30'), ('AMENT_PREFIX_PATH', '/home/farhan/turtlebot3_ws/install/turtlebot3_simulations:/home/farhan/turtlebot3_ws/install/turtlebot3_manipulation_gazebo:/home/farhan/turtlebot3_ws/install/turtlebot3_gazebo:/home/farhan/turtlebot3_ws/install/turtlebot3_fake_node:/opt/ros/humble'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('LC_NAME', 'ur_PK'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'ur_PK'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo-11:/usr/share/gazebo-11:'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'ur_PK'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/farhan/MECANUM_DRIVE/ros2_ws/build/gz_ros2_bridge_plugin'), ('TURTLEBOT3_MODEL', 'waffle_pi'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('GAZEBO_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'ur_PK'), ('LC_PAPER', 'ur_PK'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/farhan/turtlebot3_ws/install/turtlebot3_simulations:/home/farhan/turtlebot3_ws/install/turtlebot3_manipulation_gazebo:/home/farhan/turtlebot3_ws/install/turtlebot3_gazebo:/home/farhan/turtlebot3_ws/install/turtlebot3_fake_node:/opt/ros/humble')]), 'shell': False}
+[5.236591] (-) TimerEvent: {}
+[5.337540] (-) TimerEvent: {}
+[5.339792] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'[ 50%] \x1b[32mBuilding CXX object CMakeFiles/gz_ros2_bridge_plugin.dir/src/GazeboROS2Bridge.cc.o\x1b[0m\n'}
+[5.438210] (-) TimerEvent: {}
+[5.539573] (-) TimerEvent: {}
+[5.640024] (-) TimerEvent: {}
+[5.741002] (-) TimerEvent: {}
+[5.842883] (-) TimerEvent: {}
+[5.943498] (-) TimerEvent: {}
+[6.043875] (-) TimerEvent: {}
+[6.144899] (-) TimerEvent: {}
+[6.245968] (-) TimerEvent: {}
+[6.347666] (-) TimerEvent: {}
+[6.448384] (-) TimerEvent: {}
+[6.551526] (-) TimerEvent: {}
+[6.651880] (-) TimerEvent: {}
+[6.752254] (-) TimerEvent: {}
+[6.853144] (-) TimerEvent: {}
+[6.954564] (-) TimerEvent: {}
+[7.054989] (-) TimerEvent: {}
+[7.155580] (-) TimerEvent: {}
+[7.256051] (-) TimerEvent: {}
+[7.356558] (-) TimerEvent: {}
+[7.458581] (-) TimerEvent: {}
+[7.559022] (-) TimerEvent: {}
+[7.660409] (-) TimerEvent: {}
+[7.762598] (-) TimerEvent: {}
+[7.863098] (-) TimerEvent: {}
+[7.963604] (-) TimerEvent: {}
+[8.065975] (-) TimerEvent: {}
+[8.167798] (-) TimerEvent: {}
+[8.269750] (-) TimerEvent: {}
+[8.372057] (-) TimerEvent: {}
+[8.473182] (-) TimerEvent: {}
+[8.575656] (-) TimerEvent: {}
+[8.676054] (-) TimerEvent: {}
+[8.778554] (-) TimerEvent: {}
+[8.878969] (-) TimerEvent: {}
+[8.979819] (-) TimerEvent: {}
+[9.080802] (-) TimerEvent: {}
+[9.181724] (-) TimerEvent: {}
+[9.283244] (-) TimerEvent: {}
+[9.384040] (-) TimerEvent: {}
+[9.488551] (-) TimerEvent: {}
+[9.589025] (-) TimerEvent: {}
+[9.689491] (-) TimerEvent: {}
+[9.790342] (-) TimerEvent: {}
+[9.893083] (-) TimerEvent: {}
+[9.993565] (-) TimerEvent: {}
+[10.094587] (-) TimerEvent: {}
+[10.195322] (-) TimerEvent: {}
+[10.297083] (-) TimerEvent: {}
+[10.397969] (-) TimerEvent: {}
+[10.500384] (-) TimerEvent: {}
+[10.601345] (-) TimerEvent: {}
+[10.701781] (-) TimerEvent: {}
+[10.802763] (-) TimerEvent: {}
+[10.903258] (-) TimerEvent: {}
+[11.007839] (-) TimerEvent: {}
+[11.108748] (-) TimerEvent: {}
+[11.209647] (-) TimerEvent: {}
+[11.310866] (-) TimerEvent: {}
+[11.411966] (-) TimerEvent: {}
+[11.512611] (-) TimerEvent: {}
+[11.615220] (-) TimerEvent: {}
+[11.716130] (-) TimerEvent: {}
+[11.819333] (-) TimerEvent: {}
+[11.922988] (-) TimerEvent: {}
+[12.025829] (-) TimerEvent: {}
+[12.126924] (-) TimerEvent: {}
+[12.230134] (-) TimerEvent: {}
+[12.332701] (-) TimerEvent: {}
+[12.433263] (-) TimerEvent: {}
+[12.536858] (-) TimerEvent: {}
+[12.640111] (-) TimerEvent: {}
+[12.747058] (-) TimerEvent: {}
+[12.847452] (-) TimerEvent: {}
+[12.947917] (-) TimerEvent: {}
+[13.048504] (-) TimerEvent: {}
+[13.149918] (-) TimerEvent: {}
+[13.250395] (-) TimerEvent: {}
+[13.350822] (-) TimerEvent: {}
+[13.452585] (-) TimerEvent: {}
+[13.553649] (-) TimerEvent: {}
+[13.657679] (-) TimerEvent: {}
+[13.762662] (-) TimerEvent: {}
+[13.864323] (-) TimerEvent: {}
+[13.965192] (-) TimerEvent: {}
+[14.065785] (-) TimerEvent: {}
+[14.167020] (-) TimerEvent: {}
+[14.273686] (-) TimerEvent: {}
+[14.374648] (-) TimerEvent: {}
+[14.478696] (-) TimerEvent: {}
+[14.579547] (-) TimerEvent: {}
+[14.683081] (-) TimerEvent: {}
+[14.786601] (-) TimerEvent: {}
+[14.888586] (-) TimerEvent: {}
+[14.989598] (-) TimerEvent: {}
+[15.093651] (-) TimerEvent: {}
+[15.194288] (-) TimerEvent: {}
+[15.297282] (-) TimerEvent: {}
+[15.398696] (-) TimerEvent: {}
+[15.499962] (-) TimerEvent: {}
+[15.600625] (-) TimerEvent: {}
+[15.702643] (-) TimerEvent: {}
+[15.804567] (-) TimerEvent: {}
+[15.906176] (-) TimerEvent: {}
+[16.018087] (-) TimerEvent: {}
+[16.138816] (-) TimerEvent: {}
+[16.248748] (-) TimerEvent: {}
+[16.349722] (-) TimerEvent: {}
+[16.450571] (-) TimerEvent: {}
+[16.551185] (-) TimerEvent: {}
+[16.652135] (-) TimerEvent: {}
+[16.753505] (-) TimerEvent: {}
+[16.855091] (-) TimerEvent: {}
+[16.957922] (-) TimerEvent: {}
+[17.058382] (-) TimerEvent: {}
+[17.159935] (-) TimerEvent: {}
+[17.260628] (-) TimerEvent: {}
+[17.361995] (-) TimerEvent: {}
+[17.462672] (-) TimerEvent: {}
+[17.564078] (-) TimerEvent: {}
+[17.664964] (-) TimerEvent: {}
+[17.768260] (-) TimerEvent: {}
+[17.868918] (-) TimerEvent: {}
+[17.970007] (-) TimerEvent: {}
+[18.071046] (-) TimerEvent: {}
+[18.171856] (-) TimerEvent: {}
+[18.272801] (-) TimerEvent: {}
+[18.373868] (-) TimerEvent: {}
+[18.474984] (-) TimerEvent: {}
+[18.575432] (-) TimerEvent: {}
+[18.676218] (-) TimerEvent: {}
+[18.777969] (-) TimerEvent: {}
+[18.878447] (-) TimerEvent: {}
+[18.981421] (-) TimerEvent: {}
+[19.082319] (-) TimerEvent: {}
+[19.185554] (-) TimerEvent: {}
+[19.286137] (-) TimerEvent: {}
+[19.395586] (-) TimerEvent: {}
+[19.496005] (-) TimerEvent: {}
+[19.596533] (-) TimerEvent: {}
+[19.698788] (-) TimerEvent: {}
+[19.803654] (-) TimerEvent: {}
+[19.905462] (-) TimerEvent: {}
+[20.008272] (-) TimerEvent: {}
+[20.110862] (-) TimerEvent: {}
+[20.213608] (-) TimerEvent: {}
+[20.316701] (-) TimerEvent: {}
+[20.417202] (-) TimerEvent: {}
+[20.518408] (-) TimerEvent: {}
+[20.621292] (-) TimerEvent: {}
+[20.724774] (-) TimerEvent: {}
+[20.827578] (-) TimerEvent: {}
+[20.933982] (-) TimerEvent: {}
+[21.034986] (-) TimerEvent: {}
+[21.136668] (-) TimerEvent: {}
+[21.239137] (-) TimerEvent: {}
+[21.343458] (-) TimerEvent: {}
+[21.448547] (-) TimerEvent: {}
+[21.552255] (-) TimerEvent: {}
+[21.656715] (-) TimerEvent: {}
+[21.759566] (-) TimerEvent: {}
+[21.860367] (-) TimerEvent: {}
+[21.965844] (-) TimerEvent: {}
+[22.066659] (-) TimerEvent: {}
+[22.167345] (-) TimerEvent: {}
+[22.270881] (-) TimerEvent: {}
+[22.371733] (-) TimerEvent: {}
+[22.474864] (-) TimerEvent: {}
+[22.578898] (-) TimerEvent: {}
+[22.679538] (-) TimerEvent: {}
+[22.784671] (-) TimerEvent: {}
+[22.885266] (-) TimerEvent: {}
+[22.996853] (-) TimerEvent: {}
+[23.097258] (-) TimerEvent: {}
+[23.198058] (-) TimerEvent: {}
+[23.300098] (-) TimerEvent: {}
+[23.401031] (-) TimerEvent: {}
+[23.502734] (-) TimerEvent: {}
+[23.604568] (-) TimerEvent: {}
+[23.707703] (-) TimerEvent: {}
+[23.808725] (-) TimerEvent: {}
+[23.911045] (-) TimerEvent: {}
+[24.017584] (-) TimerEvent: {}
+[24.118070] (-) TimerEvent: {}
+[24.223085] (-) TimerEvent: {}
+[24.324539] (-) TimerEvent: {}
+[24.431423] (-) TimerEvent: {}
+[24.532415] (-) TimerEvent: {}
+[24.633201] (-) TimerEvent: {}
+[24.734332] (-) TimerEvent: {}
+[24.839012] (-) TimerEvent: {}
+[24.940243] (-) TimerEvent: {}
+[25.041389] (-) TimerEvent: {}
+[25.142594] (-) TimerEvent: {}
+[25.243831] (-) TimerEvent: {}
+[25.345636] (-) TimerEvent: {}
+[25.446145] (-) TimerEvent: {}
+[25.548044] (-) TimerEvent: {}
+[25.651591] (-) TimerEvent: {}
+[25.756577] (-) TimerEvent: {}
+[25.857259] (-) TimerEvent: {}
+[25.958058] (-) TimerEvent: {}
+[26.060279] (-) TimerEvent: {}
+[26.164171] (-) TimerEvent: {}
+[26.272527] (-) TimerEvent: {}
+[26.379172] (-) TimerEvent: {}
+[26.482156] (-) TimerEvent: {}
+[26.597040] (-) TimerEvent: {}
+[26.698598] (-) TimerEvent: {}
+[26.801549] (-) TimerEvent: {}
+[26.902006] (-) TimerEvent: {}
+[27.002556] (-) TimerEvent: {}
+[27.109245] (-) TimerEvent: {}
+[27.209976] (-) TimerEvent: {}
+[27.310760] (-) TimerEvent: {}
+[27.411683] (-) TimerEvent: {}
+[27.512728] (-) TimerEvent: {}
+[27.615449] (-) TimerEvent: {}
+[27.716667] (-) TimerEvent: {}
+[27.818023] (-) TimerEvent: {}
+[27.921732] (-) TimerEvent: {}
+[28.024248] (-) TimerEvent: {}
+[28.125710] (-) TimerEvent: {}
+[28.229950] (-) TimerEvent: {}
+[28.330843] (-) TimerEvent: {}
+[28.433156] (-) TimerEvent: {}
+[28.533675] (-) TimerEvent: {}
+[28.637676] (-) TimerEvent: {}
+[28.738565] (-) TimerEvent: {}
+[28.839357] (-) TimerEvent: {}
+[28.941377] (-) TimerEvent: {}
+[29.043861] (-) TimerEvent: {}
+[29.153621] (-) TimerEvent: {}
+[29.255325] (-) TimerEvent: {}
+[29.357608] (-) TimerEvent: {}
+[29.460830] (-) TimerEvent: {}
+[29.563926] (-) TimerEvent: {}
+[29.665076] (-) TimerEvent: {}
+[29.767071] (-) TimerEvent: {}
+[29.868367] (-) TimerEvent: {}
+[29.968911] (-) TimerEvent: {}
+[30.070276] (-) TimerEvent: {}
+[30.170780] (-) TimerEvent: {}
+[30.271527] (-) TimerEvent: {}
+[30.372398] (-) TimerEvent: {}
+[30.481570] (-) TimerEvent: {}
+[30.584587] (-) TimerEvent: {}
+[30.685168] (-) TimerEvent: {}
+[30.788709] (-) TimerEvent: {}
+[30.889788] (-) TimerEvent: {}
+[30.991083] (-) TimerEvent: {}
+[31.091868] (-) TimerEvent: {}
+[31.192385] (-) TimerEvent: {}
+[31.292845] (-) TimerEvent: {}
+[31.393296] (-) TimerEvent: {}
+[31.494543] (-) TimerEvent: {}
+[31.594924] (-) TimerEvent: {}
+[31.698696] (-) TimerEvent: {}
+[31.799590] (-) TimerEvent: {}
+[31.900216] (-) TimerEvent: {}
+[32.000632] (-) TimerEvent: {}
+[32.101122] (-) TimerEvent: {}
+[32.201985] (-) TimerEvent: {}
+[32.305587] (-) TimerEvent: {}
+[32.406655] (-) TimerEvent: {}
+[32.507193] (-) TimerEvent: {}
+[32.607641] (-) TimerEvent: {}
+[32.708103] (-) TimerEvent: {}
+[32.809784] (-) TimerEvent: {}
+[32.910551] (-) TimerEvent: {}
+[33.011280] (-) TimerEvent: {}
+[33.113317] (-) TimerEvent: {}
+[33.214047] (-) TimerEvent: {}
+[33.315689] (-) TimerEvent: {}
+[33.416148] (-) TimerEvent: {}
+[33.517218] (-) TimerEvent: {}
+[33.620577] (-) TimerEvent: {}
+[33.721129] (-) TimerEvent: {}
+[33.821648] (-) TimerEvent: {}
+[33.924561] (-) TimerEvent: {}
+[34.025039] (-) TimerEvent: {}
+[34.125592] (-) TimerEvent: {}
+[34.226139] (-) TimerEvent: {}
+[34.327227] (-) TimerEvent: {}
+[34.428830] (-) TimerEvent: {}
+[34.530842] (-) TimerEvent: {}
+[34.631817] (-) TimerEvent: {}
+[34.734657] (-) TimerEvent: {}
+[34.837169] (-) TimerEvent: {}
+[34.938551] (-) TimerEvent: {}
+[35.039575] (-) TimerEvent: {}
+[35.142856] (-) TimerEvent: {}
+[35.243398] (-) TimerEvent: {}
+[35.344361] (-) TimerEvent: {}
+[35.450111] (-) TimerEvent: {}
+[35.553520] (-) TimerEvent: {}
+[35.658348] (-) TimerEvent: {}
+[35.761033] (-) TimerEvent: {}
+[35.864559] (-) TimerEvent: {}
+[35.965670] (-) TimerEvent: {}
+[36.071565] (-) TimerEvent: {}
+[36.172074] (-) TimerEvent: {}
+[36.275125] (-) TimerEvent: {}
+[36.375695] (-) TimerEvent: {}
+[36.476637] (-) TimerEvent: {}
+[36.579085] (-) TimerEvent: {}
+[36.680521] (-) TimerEvent: {}
+[36.783787] (-) TimerEvent: {}
+[36.884741] (-) TimerEvent: {}
+[36.985772] (-) TimerEvent: {}
+[37.086913] (-) TimerEvent: {}
+[37.187787] (-) TimerEvent: {}
+[37.288745] (-) TimerEvent: {}
+[37.390003] (-) TimerEvent: {}
+[37.490722] (-) TimerEvent: {}
+[37.591314] (-) TimerEvent: {}
+[37.693312] (-) TimerEvent: {}
+[37.794954] (-) TimerEvent: {}
+[37.895568] (-) TimerEvent: {}
+[37.999280] (-) TimerEvent: {}
+[38.104324] (-) TimerEvent: {}
+[38.208905] (-) TimerEvent: {}
+[38.309812] (-) TimerEvent: {}
+[38.411589] (-) TimerEvent: {}
+[38.513571] (-) TimerEvent: {}
+[38.614770] (-) TimerEvent: {}
+[38.716468] (-) TimerEvent: {}
+[38.818818] (-) TimerEvent: {}
+[38.924590] (-) TimerEvent: {}
+[39.027615] (-) TimerEvent: {}
+[39.128330] (-) TimerEvent: {}
+[39.229836] (-) TimerEvent: {}
+[39.331551] (-) TimerEvent: {}
+[39.432149] (-) TimerEvent: {}
+[39.533054] (-) TimerEvent: {}
+[39.633613] (-) TimerEvent: {}
+[39.734411] (-) TimerEvent: {}
+[39.836326] (-) TimerEvent: {}
+[39.937753] (-) TimerEvent: {}
+[40.039386] (-) TimerEvent: {}
+[40.141188] (-) TimerEvent: {}
+[40.245644] (-) TimerEvent: {}
+[40.346448] (-) TimerEvent: {}
+[40.449827] (-) TimerEvent: {}
+[40.553727] (-) TimerEvent: {}
+[40.657409] (-) TimerEvent: {}
+[40.762057] (-) TimerEvent: {}
+[40.862764] (-) TimerEvent: {}
+[40.968308] (-) TimerEvent: {}
+[41.068791] (-) TimerEvent: {}
+[41.174278] (-) TimerEvent: {}
+[41.279742] (-) TimerEvent: {}
+[41.386045] (-) TimerEvent: {}
+[41.488407] (-) TimerEvent: {}
+[41.594417] (-) TimerEvent: {}
+[41.697538] (-) TimerEvent: {}
+[41.798552] (-) TimerEvent: {}
+[41.899681] (-) TimerEvent: {}
+[42.000854] (-) TimerEvent: {}
+[42.101569] (-) TimerEvent: {}
+[42.203171] (-) TimerEvent: {}
+[42.304236] (-) TimerEvent: {}
+[42.404939] (-) TimerEvent: {}
+[42.509678] (-) TimerEvent: {}
+[42.610342] (-) TimerEvent: {}
+[42.713072] (-) TimerEvent: {}
+[42.822689] (-) TimerEvent: {}
+[42.923609] (-) TimerEvent: {}
+[43.024321] (-) TimerEvent: {}
+[43.125048] (-) TimerEvent: {}
+[43.227221] (-) TimerEvent: {}
+[43.332602] (-) TimerEvent: {}
+[43.436637] (-) TimerEvent: {}
+[43.537592] (-) TimerEvent: {}
+[43.642912] (-) TimerEvent: {}
+[43.743779] (-) TimerEvent: {}
+[43.846704] (-) TimerEvent: {}
+[43.947274] (-) TimerEvent: {}
+[44.052455] (-) TimerEvent: {}
+[44.155688] (-) TimerEvent: {}
+[44.256834] (-) TimerEvent: {}
+[44.357512] (-) TimerEvent: {}
+[44.460064] (-) TimerEvent: {}
+[44.562679] (-) TimerEvent: {}
+[44.663132] (-) TimerEvent: {}
+[44.763562] (-) TimerEvent: {}
+[44.865034] (-) TimerEvent: {}
+[44.968309] (-) TimerEvent: {}
+[45.073035] (-) TimerEvent: {}
+[45.177571] (-) TimerEvent: {}
+[45.278030] (-) TimerEvent: {}
+[45.378782] (-) TimerEvent: {}
+[45.481081] (-) TimerEvent: {}
+[45.581536] (-) TimerEvent: {}
+[45.682019] (-) TimerEvent: {}
+[45.782826] (-) TimerEvent: {}
+[45.885090] (-) TimerEvent: {}
+[45.988999] (-) TimerEvent: {}
+[46.092081] (-) TimerEvent: {}
+[46.193139] (-) TimerEvent: {}
+[46.295083] (-) TimerEvent: {}
+[46.395859] (-) TimerEvent: {}
+[46.497548] (-) TimerEvent: {}
+[46.598063] (-) TimerEvent: {}
+[46.698786] (-) TimerEvent: {}
+[46.802004] (-) TimerEvent: {}
+[46.905146] (-) TimerEvent: {}
+[47.006020] (-) TimerEvent: {}
+[47.110770] (-) TimerEvent: {}
+[47.211510] (-) TimerEvent: {}
+[47.312086] (-) TimerEvent: {}
+[47.415810] (-) TimerEvent: {}
+[47.516525] (-) TimerEvent: {}
+[47.617017] (-) TimerEvent: {}
+[47.720935] (-) TimerEvent: {}
+[47.822960] (-) TimerEvent: {}
+[47.924522] (-) TimerEvent: {}
+[48.029542] (-) TimerEvent: {}
+[48.129980] (-) TimerEvent: {}
+[48.230491] (-) TimerEvent: {}
+[48.331392] (-) TimerEvent: {}
+[48.434049] (-) TimerEvent: {}
+[48.535569] (-) TimerEvent: {}
+[48.636118] (-) TimerEvent: {}
+[48.737752] (-) TimerEvent: {}
+[48.840327] (-) TimerEvent: {}
+[48.941580] (-) TimerEvent: {}
+[49.042062] (-) TimerEvent: {}
+[49.142835] (-) TimerEvent: {}
+[49.244220] (-) TimerEvent: {}
+[49.345808] (-) TimerEvent: {}
+[49.446283] (-) TimerEvent: {}
+[49.546728] (-) TimerEvent: {}
+[49.648876] (-) TimerEvent: {}
+[49.749780] (-) TimerEvent: {}
+[49.850270] (-) TimerEvent: {}
+[49.950835] (-) TimerEvent: {}
+[50.053193] (-) TimerEvent: {}
+[50.160761] (-) TimerEvent: {}
+[50.261302] (-) TimerEvent: {}
+[50.362166] (-) TimerEvent: {}
+[50.464574] (-) TimerEvent: {}
+[50.565036] (-) TimerEvent: {}
+[50.665825] (-) TimerEvent: {}
+[50.766331] (-) TimerEvent: {}
+[50.869520] (-) TimerEvent: {}
+[50.973933] (-) TimerEvent: {}
+[51.075189] (-) TimerEvent: {}
+[51.177753] (-) TimerEvent: {}
+[51.279583] (-) TimerEvent: {}
+[51.380931] (-) TimerEvent: {}
+[51.483712] (-) TimerEvent: {}
+[51.586042] (-) TimerEvent: {}
+[51.687751] (-) TimerEvent: {}
+[51.790140] (-) TimerEvent: {}
+[51.893961] (-) TimerEvent: {}
+[51.996717] (-) TimerEvent: {}
+[52.098707] (-) TimerEvent: {}
+[52.202934] (-) TimerEvent: {}
+[52.303590] (-) TimerEvent: {}
+[52.407069] (-) TimerEvent: {}
+[52.509596] (-) TimerEvent: {}
+[52.610035] (-) TimerEvent: {}
+[52.715647] (-) TimerEvent: {}
+[52.816522] (-) TimerEvent: {}
+[52.922065] (-) TimerEvent: {}
+[53.023008] (-) TimerEvent: {}
+[53.124761] (-) TimerEvent: {}
+[53.235414] (-) TimerEvent: {}
+[53.338643] (-) TimerEvent: {}
+[53.442372] (-) TimerEvent: {}
+[53.545612] (-) TimerEvent: {}
+[53.646597] (-) TimerEvent: {}
+[53.750632] (-) TimerEvent: {}
+[53.851284] (-) TimerEvent: {}
+[53.953046] (-) TimerEvent: {}
+[54.056724] (-) TimerEvent: {}
+[54.157261] (-) TimerEvent: {}
+[54.259215] (-) TimerEvent: {}
+[54.361222] (-) TimerEvent: {}
+[54.465013] (-) TimerEvent: {}
+[54.566672] (-) TimerEvent: {}
+[54.667890] (-) TimerEvent: {}
+[54.769809] (-) TimerEvent: {}
+[54.870399] (-) TimerEvent: {}
+[54.970866] (-) TimerEvent: {}
+[55.073759] (-) TimerEvent: {}
+[55.174300] (-) TimerEvent: {}
+[55.274798] (-) TimerEvent: {}
+[55.375535] (-) TimerEvent: {}
+[55.476266] (-) TimerEvent: {}
+[55.577198] (-) TimerEvent: {}
+[55.678163] (-) TimerEvent: {}
+[55.780620] (-) TimerEvent: {}
+[55.881386] (-) TimerEvent: {}
+[55.982103] (-) TimerEvent: {}
+[56.083047] (-) TimerEvent: {}
+[56.184561] (-) TimerEvent: {}
+[56.287573] (-) TimerEvent: {}
+[56.388165] (-) TimerEvent: {}
+[56.489064] (-) TimerEvent: {}
+[56.589742] (-) TimerEvent: {}
+[56.690201] (-) TimerEvent: {}
+[56.790669] (-) TimerEvent: {}
+[56.891153] (-) TimerEvent: {}
+[56.991558] (-) TimerEvent: {}
+[57.091956] (-) TimerEvent: {}
+[57.192402] (-) TimerEvent: {}
+[57.292870] (-) TimerEvent: {}
+[57.393418] (-) TimerEvent: {}
+[57.494255] (-) TimerEvent: {}
+[57.595159] (-) TimerEvent: {}
+[57.697314] (-) TimerEvent: {}
+[57.797914] (-) TimerEvent: {}
+[57.898595] (-) TimerEvent: {}
+[57.999307] (-) TimerEvent: {}
+[58.099982] (-) TimerEvent: {}
+[58.200618] (-) TimerEvent: {}
+[58.301568] (-) TimerEvent: {}
+[58.404132] (-) TimerEvent: {}
+[58.504827] (-) TimerEvent: {}
+[58.605426] (-) TimerEvent: {}
+[58.706436] (-) TimerEvent: {}
+[58.811711] (-) TimerEvent: {}
+[58.912561] (-) TimerEvent: {}
+[59.016667] (-) TimerEvent: {}
+[59.117341] (-) TimerEvent: {}
+[59.219796] (-) TimerEvent: {}
+[59.320404] (-) TimerEvent: {}
+[59.424071] (-) TimerEvent: {}
+[59.524691] (-) TimerEvent: {}
+[59.625390] (-) TimerEvent: {}
+[59.727914] (-) TimerEvent: {}
+[59.831844] (-) TimerEvent: {}
+[59.935557] (-) TimerEvent: {}
+[60.036025] (-) TimerEvent: {}
+[60.136712] (-) TimerEvent: {}
+[60.240915] (-) TimerEvent: {}
+[60.342904] (-) TimerEvent: {}
+[60.443425] (-) TimerEvent: {}
+[60.544637] (-) TimerEvent: {}
+[60.648730] (-) TimerEvent: {}
+[60.750072] (-) TimerEvent: {}
+[60.850918] (-) TimerEvent: {}
+[60.952067] (-) TimerEvent: {}
+[61.054222] (-) TimerEvent: {}
+[61.156321] (-) TimerEvent: {}
+[61.257058] (-) TimerEvent: {}
+[61.361129] (-) TimerEvent: {}
+[61.467036] (-) TimerEvent: {}
+[61.567745] (-) TimerEvent: {}
+[61.669618] (-) TimerEvent: {}
+[61.770080] (-) TimerEvent: {}
+[61.870985] (-) TimerEvent: {}
+[61.973168] (-) TimerEvent: {}
+[62.073899] (-) TimerEvent: {}
+[62.177018] (-) TimerEvent: {}
+[62.279192] (-) TimerEvent: {}
+[62.381578] (-) TimerEvent: {}
+[62.482079] (-) TimerEvent: {}
+[62.585550] (-) TimerEvent: {}
+[62.689082] (-) TimerEvent: {}
+[62.794742] (-) TimerEvent: {}
+[62.895624] (-) TimerEvent: {}
+[62.997783] (-) TimerEvent: {}
+[63.098619] (-) TimerEvent: {}
+[63.203108] (-) TimerEvent: {}
+[63.304852] (-) TimerEvent: {}
+[63.406419] (-) TimerEvent: {}
+[63.508111] (-) TimerEvent: {}
+[63.608674] (-) TimerEvent: {}
+[63.710926] (-) TimerEvent: {}
+[63.814620] (-) TimerEvent: {}
+[63.921553] (-) TimerEvent: {}
+[64.022094] (-) TimerEvent: {}
+[64.122974] (-) TimerEvent: {}
+[64.225053] (-) TimerEvent: {}
+[64.328930] (-) TimerEvent: {}
+[64.433750] (-) TimerEvent: {}
+[64.534302] (-) TimerEvent: {}
+[64.637904] (-) TimerEvent: {}
+[64.742207] (-) TimerEvent: {}
+[64.846585] (-) TimerEvent: {}
+[64.949545] (-) TimerEvent: {}
+[65.051940] (-) TimerEvent: {}
+[65.152471] (-) TimerEvent: {}
+[65.254051] (-) TimerEvent: {}
+[65.355571] (-) TimerEvent: {}
+[65.456437] (-) TimerEvent: {}
+[65.560436] (-) TimerEvent: {}
+[65.663326] (-) TimerEvent: {}
+[65.766848] (-) TimerEvent: {}
+[65.868592] (-) TimerEvent: {}
+[65.973023] (-) TimerEvent: {}
+[66.073840] (-) TimerEvent: {}
+[66.175890] (-) TimerEvent: {}
+[66.276310] (-) TimerEvent: {}
+[66.376800] (-) TimerEvent: {}
+[66.478610] (-) TimerEvent: {}
+[66.579271] (-) TimerEvent: {}
+[66.680056] (-) TimerEvent: {}
+[66.781453] (-) TimerEvent: {}
+[66.884319] (-) TimerEvent: {}
+[66.985161] (-) TimerEvent: {}
+[67.086350] (-) TimerEvent: {}
+[67.188173] (-) TimerEvent: {}
+[67.290947] (-) TimerEvent: {}
+[67.392708] (-) TimerEvent: {}
+[67.494734] (-) TimerEvent: {}
+[67.596876] (-) TimerEvent: {}
+[67.697447] (-) TimerEvent: {}
+[67.798216] (-) TimerEvent: {}
+[67.899423] (-) TimerEvent: {}
+[68.000781] (-) TimerEvent: {}
+[68.105023] (-) TimerEvent: {}
+[68.206601] (-) TimerEvent: {}
+[68.307112] (-) TimerEvent: {}
+[68.407598] (-) TimerEvent: {}
+[68.509564] (-) TimerEvent: {}
+[68.610008] (-) TimerEvent: {}
+[68.710802] (-) TimerEvent: {}
+[68.812936] (-) TimerEvent: {}
+[68.913552] (-) TimerEvent: {}
+[69.016933] (-) TimerEvent: {}
+[69.117708] (-) TimerEvent: {}
+[69.221652] (-) TimerEvent: {}
+[69.324898] (-) TimerEvent: {}
+[69.425592] (-) TimerEvent: {}
+[69.526744] (-) TimerEvent: {}
+[69.629001] (-) TimerEvent: {}
+[69.731445] (-) TimerEvent: {}
+[69.832050] (-) TimerEvent: {}
+[69.934557] (-) TimerEvent: {}
+[70.036566] (-) TimerEvent: {}
+[70.137246] (-) TimerEvent: {}
+[70.240538] (-) TimerEvent: {}
+[70.341004] (-) TimerEvent: {}
+[70.442122] (-) TimerEvent: {}
+[70.544465] (-) TimerEvent: {}
+[70.647130] (-) TimerEvent: {}
+[70.749042] (-) TimerEvent: {}
+[70.850086] (-) TimerEvent: {}
+[70.953494] (-) TimerEvent: {}
+[71.054037] (-) TimerEvent: {}
+[71.157779] (-) TimerEvent: {}
+[71.258271] (-) TimerEvent: {}
+[71.361363] (-) TimerEvent: {}
+[71.465557] (-) TimerEvent: {}
+[71.565975] (-) TimerEvent: {}
+[71.669021] (-) TimerEvent: {}
+[71.772191] (-) TimerEvent: {}
+[71.877532] (-) TimerEvent: {}
+[71.978227] (-) TimerEvent: {}
+[72.079147] (-) TimerEvent: {}
+[72.182490] (-) TimerEvent: {}
+[72.282956] (-) TimerEvent: {}
+[72.383494] (-) TimerEvent: {}
+[72.485665] (-) TimerEvent: {}
+[72.588484] (-) TimerEvent: {}
+[72.690595] (-) TimerEvent: {}
+[72.793574] (-) TimerEvent: {}
+[72.894124] (-) TimerEvent: {}
+[72.941789] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'[100%] \x1b[32m\x1b[1mLinking CXX shared library libgz_ros2_bridge_plugin.so\x1b[0m\n'}
+[72.995063] (-) TimerEvent: {}
+[73.097939] (-) TimerEvent: {}
+[73.198375] (-) TimerEvent: {}
+[73.300063] (-) TimerEvent: {}
+[73.402780] (-) TimerEvent: {}
+[73.507199] (-) TimerEvent: {}
+[73.608562] (-) TimerEvent: {}
+[73.709402] (-) TimerEvent: {}
+[73.810973] (-) TimerEvent: {}
+[73.912104] (-) TimerEvent: {}
+[74.016376] (-) TimerEvent: {}
+[74.117777] (-) TimerEvent: {}
+[74.223581] (-) TimerEvent: {}
+[74.325903] (-) TimerEvent: {}
+[74.428861] (-) TimerEvent: {}
+[74.530286] (-) TimerEvent: {}
+[74.633583] (-) TimerEvent: {}
+[74.734058] (-) TimerEvent: {}
+[74.838777] (-) TimerEvent: {}
+[74.939971] (-) TimerEvent: {}
+[75.041036] (-) TimerEvent: {}
+[75.142357] (-) TimerEvent: {}
+[75.244560] (-) TimerEvent: {}
+[75.344971] (-) TimerEvent: {}
+[75.445519] (-) TimerEvent: {}
+[75.546026] (-) TimerEvent: {}
+[75.646648] (-) TimerEvent: {}
+[75.748564] (-) TimerEvent: {}
+[75.849145] (-) TimerEvent: {}
+[75.950778] (-) TimerEvent: {}
+[76.051217] (-) TimerEvent: {}
+[76.151687] (-) TimerEvent: {}
+[76.253508] (-) TimerEvent: {}
+[76.355061] (-) TimerEvent: {}
+[76.458884] (-) TimerEvent: {}
+[76.559812] (-) TimerEvent: {}
+[76.635607] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'[100%] Built target gz_ros2_bridge_plugin\n'}
+[76.659891] (-) TimerEvent: {}
+[76.682218] (gz_ros2_bridge_plugin) CommandEnded: {'returncode': 0}
+[76.689732] (gz_ros2_bridge_plugin) JobProgress: {'identifier': 'gz_ros2_bridge_plugin', 'progress': 'install'}
+[76.755556] (gz_ros2_bridge_plugin) Command: {'cmd': ['/usr/bin/cmake', '--install', '/home/farhan/MECANUM_DRIVE/ros2_ws/build/gz_ros2_bridge_plugin'], 'cwd': '/home/farhan/MECANUM_DRIVE/ros2_ws/build/gz_ros2_bridge_plugin', 'env': OrderedDict([('GJS_DEBUG_TOPICS', 'JS ERROR;JS LOG'), ('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'farhan'), ('LC_TIME', 'ur_PK'), ('XDG_SESSION_TYPE', 'wayland'), ('GIT_ASKPASS', '/usr/share/antigravity/resources/app/extensions/git/dist/askpass.sh'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins::/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('ANTIGRAVITY_CLI_ALIAS', 'agy'), ('HOME', '/home/farhan'), ('CHROME_DESKTOP', 'antigravity.desktop'), ('OLDPWD', '/home/farhan/MECANUM_DRIVE'), ('TERM_PROGRAM_VERSION', '1.104.0'), ('DESKTOP_SESSION', 'ubuntu'), ('GIO_LAUNCHED_DESKTOP_FILE', '/usr/share/applications/antigravity.desktop'), ('GAZEBO_MASTER_URI', 'http://localhost:11345'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('PAGER', 'cat'), ('VSCODE_GIT_ASKPASS_MAIN', '/usr/share/antigravity/resources/app/extensions/git/dist/askpass-main.js'), ('LC_MONETARY', 'ur_PK'), ('VSCODE_GIT_ASKPASS_NODE', '/usr/share/antigravity/antigravity'), ('MANAGERPID', '907'), ('SYSTEMD_EXEC_PID', '1065'), ('IM_CONFIG_CHECK_ENV', '1'), ('VSCODE_PYTHON_AUTOACTIVATE_GUARD', '1'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('ANTIGRAVITY_AGENT', '1'), ('GIO_LAUNCHED_DESKTOP_FILE_PID', '3301'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/farhan/turtlebot3_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'farhan'), ('JOURNAL_STREAM', '8:10481'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'farhan'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo-11/models:/usr/share/gazebo-11/models:'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('PATH', '/home/farhan/.local/bin:/opt/ros/humble/bin:/home/farhan/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/farhan-HP-EliteBook-840-G3:@/tmp/.ICE-unix/1014,unix/farhan-HP-EliteBook-840-G3:/tmp/.ICE-unix/1014'), ('INVOCATION_ID', 'acf3554fa6874bd6b9365fc0d115bbc1'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'ur_PK'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('GDK_BACKEND', 'x11'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'Unity'), ('LC_TELEPHONE', 'ur_PK'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.MO0SI3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('VSCODE_GIT_IPC_HANDLE', '/run/user/1000/vscode-git-ee0bf26ec7.sock'), ('TERM_PROGRAM', 'vscode'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '30'), ('AMENT_PREFIX_PATH', '/home/farhan/turtlebot3_ws/install/turtlebot3_simulations:/home/farhan/turtlebot3_ws/install/turtlebot3_manipulation_gazebo:/home/farhan/turtlebot3_ws/install/turtlebot3_gazebo:/home/farhan/turtlebot3_ws/install/turtlebot3_fake_node:/opt/ros/humble'), ('ORIGINAL_XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('SHELL', '/bin/bash'), ('LC_NAME', 'ur_PK'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'ur_PK'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo-11:/usr/share/gazebo-11:'), ('GJS_DEBUG_OUTPUT', 'stderr'), ('LC_IDENTIFICATION', 'ur_PK'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('VSCODE_GIT_ASKPASS_EXTRA_ARGS', ''), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/farhan/MECANUM_DRIVE/ros2_ws/build/gz_ros2_bridge_plugin'), ('TURTLEBOT3_MODEL', 'waffle_pi'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('GAZEBO_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'ur_PK'), ('LC_PAPER', 'ur_PK'), ('COLCON', '1'), ('CMAKE_PREFIX_PATH', '/home/farhan/turtlebot3_ws/install/turtlebot3_simulations:/home/farhan/turtlebot3_ws/install/turtlebot3_manipulation_gazebo:/home/farhan/turtlebot3_ws/install/turtlebot3_gazebo:/home/farhan/turtlebot3_ws/install/turtlebot3_fake_node:/opt/ros/humble')]), 'shell': False}
+[76.760061] (-) TimerEvent: {}
+[76.778434] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Install configuration: ""\n'}
+[76.780357] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Installing: /home/farhan/MECANUM_DRIVE/ros2_ws/install/gz_ros2_bridge_plugin/lib/libgz_ros2_bridge_plugin.so\n'}
+[76.811487] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Set runtime path of "/home/farhan/MECANUM_DRIVE/ros2_ws/install/gz_ros2_bridge_plugin/lib/libgz_ros2_bridge_plugin.so" to ""\n'}
+[76.814053] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Installing: /home/farhan/MECANUM_DRIVE/ros2_ws/install/gz_ros2_bridge_plugin/share/gz_ros2_bridge_plugin/worlds\n'}
+[76.814923] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Installing: /home/farhan/MECANUM_DRIVE/ros2_ws/install/gz_ros2_bridge_plugin/share/gz_ros2_bridge_plugin/worlds/mecanum_drive_with_ros2_bridge.sdf\n'}
+[76.818051] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Installing: /home/farhan/MECANUM_DRIVE/ros2_ws/install/gz_ros2_bridge_plugin/share/ament_index/resource_index/package_run_dependencies/gz_ros2_bridge_plugin\n'}
+[76.820738] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Installing: /home/farhan/MECANUM_DRIVE/ros2_ws/install/gz_ros2_bridge_plugin/share/ament_index/resource_index/parent_prefix_path/gz_ros2_bridge_plugin\n'}
+[76.821056] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Installing: /home/farhan/MECANUM_DRIVE/ros2_ws/install/gz_ros2_bridge_plugin/share/gz_ros2_bridge_plugin/environment/ament_prefix_path.sh\n'}
+[76.821216] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Installing: /home/farhan/MECANUM_DRIVE/ros2_ws/install/gz_ros2_bridge_plugin/share/gz_ros2_bridge_plugin/environment/ament_prefix_path.dsv\n'}
+[76.821367] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Installing: /home/farhan/MECANUM_DRIVE/ros2_ws/install/gz_ros2_bridge_plugin/share/gz_ros2_bridge_plugin/environment/path.sh\n'}
+[76.821954] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Installing: /home/farhan/MECANUM_DRIVE/ros2_ws/install/gz_ros2_bridge_plugin/share/gz_ros2_bridge_plugin/environment/path.dsv\n'}
+[76.822956] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Installing: /home/farhan/MECANUM_DRIVE/ros2_ws/install/gz_ros2_bridge_plugin/share/gz_ros2_bridge_plugin/local_setup.bash\n'}
+[76.823895] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Installing: /home/farhan/MECANUM_DRIVE/ros2_ws/install/gz_ros2_bridge_plugin/share/gz_ros2_bridge_plugin/local_setup.sh\n'}
+[76.826104] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Installing: /home/farhan/MECANUM_DRIVE/ros2_ws/install/gz_ros2_bridge_plugin/share/gz_ros2_bridge_plugin/local_setup.zsh\n'}
+[76.827831] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Installing: /home/farhan/MECANUM_DRIVE/ros2_ws/install/gz_ros2_bridge_plugin/share/gz_ros2_bridge_plugin/local_setup.dsv\n'}
+[76.828322] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Installing: /home/farhan/MECANUM_DRIVE/ros2_ws/install/gz_ros2_bridge_plugin/share/gz_ros2_bridge_plugin/package.dsv\n'}
+[76.831532] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Installing: /home/farhan/MECANUM_DRIVE/ros2_ws/install/gz_ros2_bridge_plugin/share/ament_index/resource_index/packages/gz_ros2_bridge_plugin\n'}
+[76.831834] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Installing: /home/farhan/MECANUM_DRIVE/ros2_ws/install/gz_ros2_bridge_plugin/share/gz_ros2_bridge_plugin/cmake/gz_ros2_bridge_pluginConfig.cmake\n'}
+[76.832053] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Installing: /home/farhan/MECANUM_DRIVE/ros2_ws/install/gz_ros2_bridge_plugin/share/gz_ros2_bridge_plugin/cmake/gz_ros2_bridge_pluginConfig-version.cmake\n'}
+[76.832978] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Installing: /home/farhan/MECANUM_DRIVE/ros2_ws/install/gz_ros2_bridge_plugin/share/gz_ros2_bridge_plugin/package.xml\n'}
+[76.839314] (gz_ros2_bridge_plugin) CommandEnded: {'returncode': 0}
+[76.860419] (-) TimerEvent: {}
+[76.965013] (-) TimerEvent: {}
+[76.969285] (gz_ros2_bridge_plugin) JobEnded: {'identifier': 'gz_ros2_bridge_plugin', 'rc': 0}
+[76.974617] (-) EventReactorShutdown: {}

@@ -1,0 +1,4 @@
+Invoking command in '/home/farhan/MECANUM_DRIVE/ros2_ws/build/gz_ros2_bridge_plugin': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/farhan/MECANUM_DRIVE/ros2_ws/build/gz_ros2_bridge_plugin -- -j4 -l4
+Invoked command in '/home/farhan/MECANUM_DRIVE/ros2_ws/build/gz_ros2_bridge_plugin' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/farhan/MECANUM_DRIVE/ros2_ws/build/gz_ros2_bridge_plugin -- -j4 -l4
+Invoking command in '/home/farhan/MECANUM_DRIVE/ros2_ws/build/gz_ros2_bridge_plugin': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/farhan/MECANUM_DRIVE/ros2_ws/build/gz_ros2_bridge_plugin
+Invoked command in '/home/farhan/MECANUM_DRIVE/ros2_ws/build/gz_ros2_bridge_plugin' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/farhan/MECANUM_DRIVE/ros2_ws/build/gz_ros2_bridge_plugin

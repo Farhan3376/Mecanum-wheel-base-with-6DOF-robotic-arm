@@ -1,0 +1,142 @@
+[0.000000] (-) TimerEvent: {}
+[0.003570] (gz_ros2_bridge_plugin) JobQueued: {'identifier': 'gz_ros2_bridge_plugin', 'dependencies': OrderedDict()}
+[0.003713] (gz_ros2_bridge_plugin) JobStarted: {'identifier': 'gz_ros2_bridge_plugin'}
+[0.060548] (gz_ros2_bridge_plugin) JobProgress: {'identifier': 'gz_ros2_bridge_plugin', 'progress': 'cmake'}
+[0.061659] (gz_ros2_bridge_plugin) Command: {'cmd': ['/usr/bin/cmake', '/home/farhan/MECANUM_DRIVE/ros2_ws/gz_ros2_bridge_plugin', '-DCMAKE_INSTALL_PREFIX=/home/farhan/MECANUM_DRIVE/ros2_ws/install/gz_ros2_bridge_plugin'], 'cwd': '/home/farhan/MECANUM_DRIVE/ros2_ws/build/gz_ros2_bridge_plugin', 'env': OrderedDict([('LESSOPEN', '| /usr/bin/lesspipe %s'), ('USER', 'farhan'), ('LC_TIME', 'ur_PK'), ('XDG_SESSION_TYPE', 'wayland'), ('SHLVL', '1'), ('LD_LIBRARY_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:/opt/ros/humble/opt/rviz_ogre_vendor/lib:/opt/ros/humble/lib/x86_64-linux-gnu:/opt/ros/humble/lib:/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('HOME', '/home/farhan'), ('OLDPWD', '/home/farhan'), ('DESKTOP_SESSION', 'ubuntu'), ('GAZEBO_MASTER_URI', 'http://localhost:11345'), ('ROS_PYTHON_VERSION', '3'), ('GNOME_SHELL_SESSION_MODE', 'ubuntu'), ('GTK_MODULES', 'gail:atk-bridge'), ('LC_MONETARY', 'ur_PK'), ('SYSTEMD_EXEC_PID', '1065'), ('DBUS_SESSION_BUS_ADDRESS', 'unix:path=/run/user/1000/bus'), ('COLORTERM', 'truecolor'), ('IM_CONFIG_PHASE', '1'), ('WAYLAND_DISPLAY', 'wayland-0'), ('COLCON_PREFIX_PATH', '/home/farhan/turtlebot3_ws/install'), ('ROS_DISTRO', 'humble'), ('LOGNAME', 'farhan'), ('_', '/usr/bin/colcon'), ('ROS_VERSION', '2'), ('XDG_SESSION_CLASS', 'user'), ('USERNAME', 'farhan'), ('TERM', 'xterm-256color'), ('GAZEBO_MODEL_PATH', '/usr/share/gazebo-11/models:'), ('GNOME_DESKTOP_SESSION_ID', 'this-is-deprecated'), ('ROS_LOCALHOST_ONLY', '0'), ('OGRE_RESOURCE_PATH', '/usr/lib/x86_64-linux-gnu/OGRE-1.9.0'), ('PATH', '/opt/ros/humble/bin:/home/farhan/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin'), ('SESSION_MANAGER', 'local/farhan-HP-EliteBook-840-G3:@/tmp/.ICE-unix/1014,unix/farhan-HP-EliteBook-840-G3:/tmp/.ICE-unix/1014'), ('XDG_MENU_PREFIX', 'gnome-'), ('LC_ADDRESS', 'ur_PK'), ('GNOME_TERMINAL_SCREEN', '/org/gnome/Terminal/screen/1d0a8b6e_65d0_4903_8ddb_e45a8c3e1329'), ('GNOME_SETUP_DISPLAY', ':1'), ('XDG_RUNTIME_DIR', '/run/user/1000'), ('DISPLAY', ':0'), ('LANG', 'en_US.UTF-8'), ('XDG_CURRENT_DESKTOP', 'ubuntu:GNOME'), ('LC_TELEPHONE', 'ur_PK'), ('XMODIFIERS', '@im=ibus'), ('XDG_SESSION_DESKTOP', 'ubuntu'), ('XAUTHORITY', '/run/user/1000/.mutter-Xwaylandauth.MO0SI3'), ('LS_COLORS', 'rs=0:di=01;34:ln=01;36:mh=00:pi=40;33:so=01;35:do=01;35:bd=40;33;01:cd=40;33;01:or=40;31;01:mi=00:su=37;41:sg=30;43:ca=30;41:tw=30;42:ow=34;42:st=37;44:ex=01;32:*.tar=01;31:*.tgz=01;31:*.arc=01;31:*.arj=01;31:*.taz=01;31:*.lha=01;31:*.lz4=01;31:*.lzh=01;31:*.lzma=01;31:*.tlz=01;31:*.txz=01;31:*.tzo=01;31:*.t7z=01;31:*.zip=01;31:*.z=01;31:*.dz=01;31:*.gz=01;31:*.lrz=01;31:*.lz=01;31:*.lzo=01;31:*.xz=01;31:*.zst=01;31:*.tzst=01;31:*.bz2=01;31:*.bz=01;31:*.tbz=01;31:*.tbz2=01;31:*.tz=01;31:*.deb=01;31:*.rpm=01;31:*.jar=01;31:*.war=01;31:*.ear=01;31:*.sar=01;31:*.rar=01;31:*.alz=01;31:*.ace=01;31:*.zoo=01;31:*.cpio=01;31:*.7z=01;31:*.rz=01;31:*.cab=01;31:*.wim=01;31:*.swm=01;31:*.dwm=01;31:*.esd=01;31:*.jpg=01;35:*.jpeg=01;35:*.mjpg=01;35:*.mjpeg=01;35:*.gif=01;35:*.bmp=01;35:*.pbm=01;35:*.pgm=01;35:*.ppm=01;35:*.tga=01;35:*.xbm=01;35:*.xpm=01;35:*.tif=01;35:*.tiff=01;35:*.png=01;35:*.svg=01;35:*.svgz=01;35:*.mng=01;35:*.pcx=01;35:*.mov=01;35:*.mpg=01;35:*.mpeg=01;35:*.m2v=01;35:*.mkv=01;35:*.webm=01;35:*.webp=01;35:*.ogm=01;35:*.mp4=01;35:*.m4v=01;35:*.mp4v=01;35:*.vob=01;35:*.qt=01;35:*.nuv=01;35:*.wmv=01;35:*.asf=01;35:*.rm=01;35:*.rmvb=01;35:*.flc=01;35:*.avi=01;35:*.fli=01;35:*.flv=01;35:*.gl=01;35:*.dl=01;35:*.xcf=01;35:*.xwd=01;35:*.yuv=01;35:*.cgm=01;35:*.emf=01;35:*.ogv=01;35:*.ogx=01;35:*.aac=00;36:*.au=00;36:*.flac=00;36:*.m4a=00;36:*.mid=00;36:*.midi=00;36:*.mka=00;36:*.mp3=00;36:*.mpc=00;36:*.ogg=00;36:*.ra=00;36:*.wav=00;36:*.oga=00;36:*.opus=00;36:*.spx=00;36:*.xspf=00;36:'), ('GNOME_TERMINAL_SERVICE', ':1.257'), ('SSH_AGENT_LAUNCHER', 'gnome-keyring'), ('SSH_AUTH_SOCK', '/run/user/1000/keyring/ssh'), ('ROS_DOMAIN_ID', '30'), ('AMENT_PREFIX_PATH', '/home/farhan/turtlebot3_ws/install/turtlebot3_simulations:/home/farhan/turtlebot3_ws/install/turtlebot3_manipulation_gazebo:/home/farhan/turtlebot3_ws/install/turtlebot3_gazebo:/home/farhan/turtlebot3_ws/install/turtlebot3_fake_node:/opt/ros/humble'), ('SHELL', '/bin/bash'), ('LC_NAME', 'ur_PK'), ('QT_ACCESSIBILITY', '1'), ('GDMSESSION', 'ubuntu'), ('LESSCLOSE', '/usr/bin/lesspipe %s %s'), ('LC_MEASUREMENT', 'ur_PK'), ('GAZEBO_RESOURCE_PATH', '/usr/share/gazebo-11:'), ('LC_IDENTIFICATION', 'ur_PK'), ('GAZEBO_MODEL_DATABASE_URI', 'http://models.gazebosim.org'), ('QT_IM_MODULE', 'ibus'), ('PWD', '/home/farhan/MECANUM_DRIVE/ros2_ws/build/gz_ros2_bridge_plugin'), ('TURTLEBOT3_MODEL', 'waffle_pi'), ('LC_ALL', 'en_US.UTF-8'), ('XDG_CONFIG_DIRS', '/etc/xdg/xdg-ubuntu:/etc/xdg'), ('GAZEBO_PLUGIN_PATH', '/usr/lib/x86_64-linux-gnu/gazebo-11/plugins:'), ('XDG_DATA_DIRS', '/usr/share/ubuntu:/usr/local/share/:/usr/share/:/var/lib/snapd/desktop'), ('PYTHONPATH', '/opt/ros/humble/lib/python3.10/site-packages:/opt/ros/humble/local/lib/python3.10/dist-packages'), ('LC_NUMERIC', 'ur_PK'), ('LC_PAPER', 'ur_PK'), ('COLCON', '1'), ('VTE_VERSION', '6800'), ('CMAKE_PREFIX_PATH', '/home/farhan/turtlebot3_ws/install/turtlebot3_simulations:/home/farhan/turtlebot3_ws/install/turtlebot3_manipulation_gazebo:/home/farhan/turtlebot3_ws/install/turtlebot3_gazebo:/home/farhan/turtlebot3_ws/install/turtlebot3_fake_node:/opt/ros/humble')]), 'shell': False}
+[0.099553] (-) TimerEvent: {}
+[0.200709] (-) TimerEvent: {}
+[0.302310] (-) TimerEvent: {}
+[0.403036] (-) TimerEvent: {}
+[0.506225] (-) TimerEvent: {}
+[0.591452] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- The C compiler identification is GNU 11.4.0\n'}
+[0.606348] (-) TimerEvent: {}
+[0.707016] (-) TimerEvent: {}
+[0.810467] (-) TimerEvent: {}
+[0.911147] (-) TimerEvent: {}
+[1.012319] (-) TimerEvent: {}
+[1.087038] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- The CXX compiler identification is GNU 11.4.0\n'}
+[1.113678] (-) TimerEvent: {}
+[1.149080] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Detecting C compiler ABI info\n'}
+[1.215542] (-) TimerEvent: {}
+[1.316229] (-) TimerEvent: {}
+[1.418573] (-) TimerEvent: {}
+[1.522246] (-) TimerEvent: {}
+[1.626551] (-) TimerEvent: {}
+[1.675533] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Detecting C compiler ABI info - done\n'}
+[1.728601] (-) TimerEvent: {}
+[1.750278] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Check for working C compiler: /usr/bin/cc - skipped\n'}
+[1.751626] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Detecting C compile features\n'}
+[1.758037] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Detecting C compile features - done\n'}
+[1.781097] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info\n'}
+[1.828988] (-) TimerEvent: {}
+[1.931568] (-) TimerEvent: {}
+[2.033205] (-) TimerEvent: {}
+[2.133771] (-) TimerEvent: {}
+[2.180082] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Detecting CXX compiler ABI info - done\n'}
+[2.214050] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Check for working CXX compiler: /usr/bin/c++ - skipped\n'}
+[2.215840] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Detecting CXX compile features\n'}
+[2.221770] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Detecting CXX compile features - done\n'}
+[2.235079] (-) TimerEvent: {}
+[2.290659] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)\n'}
+[2.335323] (-) TimerEvent: {}
+[2.436530] (-) TimerEvent: {}
+[2.537257] (-) TimerEvent: {}
+[2.638360] (-) TimerEvent: {}
+[2.739400] (-) TimerEvent: {}
+[2.840722] (-) TimerEvent: {}
+[2.943072] (-) TimerEvent: {}
+[3.044113] (-) TimerEvent: {}
+[3.103430] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Found Python3: /usr/bin/python3 (found version "3.10.12") found components: Interpreter \n'}
+[3.144861] (-) TimerEvent: {}
+[3.246363] (-) TimerEvent: {}
+[3.347635] (-) TimerEvent: {}
+[3.450759] (-) TimerEvent: {}
+[3.551975] (-) TimerEvent: {}
+[3.652986] (-) TimerEvent: {}
+[3.700858] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Found rclcpp: 16.0.14 (/opt/ros/humble/share/rclcpp/cmake)\n'}
+[3.753124] (-) TimerEvent: {}
+[3.853905] (-) TimerEvent: {}
+[3.959000] (-) TimerEvent: {}
+[4.040219] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)\n'}
+[4.060563] (-) TimerEvent: {}
+[4.074162] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)\n'}
+[4.133024] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)\n'}
+[4.161156] (-) TimerEvent: {}
+[4.240688] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c\n'}
+[4.261394] (-) TimerEvent: {}
+[4.359897] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp\n'}
+[4.362643] (-) TimerEvent: {}
+[4.466313] (-) TimerEvent: {}
+[4.570503] (-) TimerEvent: {}
+[4.673096] (-) TimerEvent: {}
+[4.703963] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)\n'}
+[4.729546] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Found rmw_fastrtps_cpp: 6.2.8 (/opt/ros/humble/share/rmw_fastrtps_cpp/cmake)\n'}
+[4.773260] (-) TimerEvent: {}
+[4.874351] (-) TimerEvent: {}
+[4.977870] (-) TimerEvent: {}
+[5.082841] (-) TimerEvent: {}
+[5.185456] (-) TimerEvent: {}
+[5.274684] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.2")  \n'}
+[5.285770] (-) TimerEvent: {}
+[5.389880] (-) TimerEvent: {}
+[5.430968] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Found FastRTPS: /opt/ros/humble/include  \n'}
+[5.491667] (-) TimerEvent: {}
+[5.592924] (-) TimerEvent: {}
+[5.632836] (gz_ros2_bridge_plugin) StdoutLine: {'line': b"-- Using RMW implementation 'rmw_fastrtps_cpp' as default\n"}
+[5.693035] (-) TimerEvent: {}
+[5.710991] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for pthread.h\n'}
+[5.796896] (-) TimerEvent: {}
+[5.897771] (-) TimerEvent: {}
+[6.001544] (-) TimerEvent: {}
+[6.102264] (-) TimerEvent: {}
+[6.147528] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Looking for pthread.h - found\n'}
+[6.148067] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD\n'}
+[6.202678] (-) TimerEvent: {}
+[6.305650] (-) TimerEvent: {}
+[6.407821] (-) TimerEvent: {}
+[6.511989] (-) TimerEvent: {}
+[6.532294] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success\n'}
+[6.535151] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Found Threads: TRUE  \n'}
+[6.614525] (-) TimerEvent: {}
+[6.715180] (-) TimerEvent: {}
+[6.818801] (-) TimerEvent: {}
+[6.919558] (-) TimerEvent: {}
+[6.942853] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Found geometry_msgs: 4.9.0 (/opt/ros/humble/share/geometry_msgs/cmake)\n'}
+[7.019869] (-) TimerEvent: {}
+[7.053623] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Found nav_msgs: 4.9.0 (/opt/ros/humble/share/nav_msgs/cmake)\n'}
+[7.120184] (-) TimerEvent: {}
+[7.190594] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)\n'}
+[7.220392] (-) TimerEvent: {}
+[7.316720] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Found tf2_ros: 0.25.16 (/opt/ros/humble/share/tf2_ros/cmake)\n'}
+[7.321060] (-) TimerEvent: {}
+[7.421524] (-) TimerEvent: {}
+[7.522191] (-) TimerEvent: {}
+[7.622926] (-) TimerEvent: {}
+[7.724487] (-) TimerEvent: {}
+[7.825070] (-) TimerEvent: {}
+[7.926743] (-) TimerEvent: {}
+[8.029405] (-) TimerEvent: {}
+[8.109907] (gz_ros2_bridge_plugin) StderrLine: {'line': b'\x1b[31mCMake Error at CMakeLists.txt:15 (find_package):\n'}
+[8.110514] (gz_ros2_bridge_plugin) StderrLine: {'line': b'  By not providing "Findgz-cmake3.cmake" in CMAKE_MODULE_PATH this project\n'}
+[8.111553] (gz_ros2_bridge_plugin) StderrLine: {'line': b'  has asked CMake to find a package configuration file provided by\n'}
+[8.115516] (gz_ros2_bridge_plugin) StderrLine: {'line': b'  "gz-cmake3", but CMake did not find one.\n'}
+[8.116204] (gz_ros2_bridge_plugin) StderrLine: {'line': b'\n'}
+[8.120571] (gz_ros2_bridge_plugin) StderrLine: {'line': b'  Could not find a package configuration file provided by "gz-cmake3" with\n'}
+[8.120878] (gz_ros2_bridge_plugin) StderrLine: {'line': b'  any of the following names:\n'}
+[8.121062] (gz_ros2_bridge_plugin) StderrLine: {'line': b'\n'}
+[8.121235] (gz_ros2_bridge_plugin) StderrLine: {'line': b'    gz-cmake3Config.cmake\n'}
+[8.121399] (gz_ros2_bridge_plugin) StderrLine: {'line': b'    gz-cmake3-config.cmake\n'}
+[8.121587] (gz_ros2_bridge_plugin) StderrLine: {'line': b'\n'}
+[8.121754] (gz_ros2_bridge_plugin) StderrLine: {'line': b'  Add the installation prefix of "gz-cmake3" to CMAKE_PREFIX_PATH or set\n'}
+[8.121920] (gz_ros2_bridge_plugin) StderrLine: {'line': b'  "gz-cmake3_DIR" to a directory containing one of the above files.  If\n'}
+[8.122080] (gz_ros2_bridge_plugin) StderrLine: {'line': b'  "gz-cmake3" provides a separate development package or SDK, be sure it has\n'}
+[8.122243] (gz_ros2_bridge_plugin) StderrLine: {'line': b'  been installed.\n'}
+[8.122407] (gz_ros2_bridge_plugin) StderrLine: {'line': b'\n'}
+[8.122588] (gz_ros2_bridge_plugin) StderrLine: {'line': b'\x1b[0m\n'}
+[8.122753] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'-- Configuring incomplete, errors occurred!\n'}
+[8.122930] (gz_ros2_bridge_plugin) StdoutLine: {'line': b'See also "/home/farhan/MECANUM_DRIVE/ros2_ws/build/gz_ros2_bridge_plugin/CMakeFiles/CMakeOutput.log".\n'}
+[8.131573] (-) TimerEvent: {}
+[8.168702] (gz_ros2_bridge_plugin) CommandEnded: {'returncode': 1}
+[8.233362] (-) TimerEvent: {}
+[8.271827] (gz_ros2_bridge_plugin) JobEnded: {'identifier': 'gz_ros2_bridge_plugin', 'rc': 1}
+[8.287556] (-) EventReactorShutdown: {}
